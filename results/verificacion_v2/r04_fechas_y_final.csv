@@ -1,0 +1,7 @@
+analisis,n_don,cambio,p_baja,p_2c,p_alta,ciudades
+principal,31,-45.3,0.0053,0.0069,0.9947,76109 -70%; 27001 -34%; BAQ -18%
+"toda la vigencia (BUN oct22-mar23, QUI ene23-ago24, BAQ sep25-ene26)",31,-43.3,0.006,0.0074,0.994,76109 -71%; 27001 -23%; BAQ -18%
+FINAL principal,31,35.6,0.9218,0.1387,0.0782,76109 +70%; 27001 -22%; BAQ +87%
+FINAL + ruptura Buenaventura abr-2023 (4m),31,79.1,0.9964,0.0039,0.0036,76109 +70%; 27001 -22%; BAQ +87%; 76109 +313%
+solo ruptura Buenaventura abr-2023,31,313.0,1.0,0.0,0.0,76109 +313%
+sin donantes expuestos a ceses nacionales 2023,19,-45.3,0.0,0.0,1.0,76109 -69%; 27001 -33%; BAQ -20%

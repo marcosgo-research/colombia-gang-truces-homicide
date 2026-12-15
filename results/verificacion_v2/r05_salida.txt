@@ -1,0 +1,5 @@
+BUENAVENTURA 2022-10 -69.9% rango 2/32 -> p_baja Fisher 0.062 | 3 placebos mas bajos: [('TIBU', -73), ('YUMBO', -51), ('NEIVA', -39)]
+QUIBDO 2023-01 -33.5% rango 4/32 -> p_baja Fisher 0.125 | 3 placebos mas bajos: [('SAN ANDRES DE TUMACO', -62), ('CAUCASIA', -58), ('TIBU', -47)]
+BARRANQUILLA AM 2025-09 -18.3% rango 8/32 -> p_baja Fisher 0.250 | 3 placebos mas bajos: [('CIENAGA', -51), ('GUADALAJARA DE BUGA', -34), ('SANTA MARTA', -31)]
+BUENAVENTURA 2023-09 +11.0% rango 21/32 -> p_baja Fisher 0.656 | 3 placebos mas bajos: [('MONTERIA', -46), ('SAN ANDRES DE TUMACO', -42), ('TIBU', -26)]
+QUIBDO 2025-01 -10.7% rango 13/32 -> p_baja Fisher 0.406 | 3 placebos mas bajos: [('MONTERIA', -51), ('SAN ANDRES DE TUMACO', -50), ('SINCELEJO', -50)]

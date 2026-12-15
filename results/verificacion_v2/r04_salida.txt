@@ -1,0 +1,12 @@
+{'analisis': 'principal', 'n_don': 31, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0053), 'p_2c': np.float64(0.0069), 'p_alta': np.float64(0.9947), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%'}
+{'analisis': 'toda la vigencia (BUN oct22-mar23, QUI ene23-ago24, BAQ sep25-ene26)', 'n_don': 31, 'cambio': np.float64(-43.3), 'p_baja': np.float64(0.006), 'p_2c': np.float64(0.0074), 'p_alta': np.float64(0.994), 'ciudades': '76109 -71%; 27001 -23%; BAQ -18%'}
+{'analisis': 'FINAL principal', 'n_don': 31, 'cambio': np.float64(35.6), 'p_baja': np.float64(0.9218), 'p_2c': np.float64(0.1387), 'p_alta': np.float64(0.0782), 'ciudades': '76109 +70%; 27001 -22%; BAQ +87%'}
+{'analisis': 'FINAL + ruptura Buenaventura abr-2023 (4m)', 'n_don': 31, 'cambio': np.float64(79.1), 'p_baja': np.float64(0.9964), 'p_2c': np.float64(0.0039), 'p_alta': np.float64(0.0036), 'ciudades': '76109 +70%; 27001 -22%; BAQ +87%; 76109 +313%'}
+{'analisis': 'solo ruptura Buenaventura abr-2023', 'n_don': 31, 'cambio': np.float64(313.0), 'p_baja': np.float64(1.0), 'p_2c': np.float64(0.0), 'p_alta': np.float64(0.0), 'ciudades': '76109 +313%'}
+excluidos: ['SAN ANDRES DE TUMACO', 'POPAYAN', 'SINCELEJO', 'SANTANDER DE QUILICHAO', 'CIENAGA', 'ZONA BANANERA', 'TIBU', 'MONTERIA', 'BARRANCABERMEJA', 'CAUCASIA', 'JAMUNDI', 'SANTA MARTA']
+{'analisis': 'sin donantes expuestos a ceses nacionales 2023', 'n_don': 19, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0), 'p_2c': np.float64(0.0), 'p_alta': np.float64(1.0), 'ciudades': '76109 -69%; 27001 -33%; BAQ -20%'}
+quitar un donante: cambio -45.9 a -44.7 ; p_baja 0.0011 a 0.0059
+            sin  cambio  p_baja
+21    SINCELEJO   -44.8  0.0058
+1   BOGOTA D.C.   -45.8  0.0059
+23         CALI   -45.3  0.0059

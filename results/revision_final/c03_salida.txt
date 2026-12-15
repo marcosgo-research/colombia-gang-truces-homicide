@@ -1,0 +1,15 @@
+vigor, Bna hasta 2022-12: -45.0 IC90 [-59.4,-22.6] IC95 [-61.6,-15.1] p1=0.0046 p2=0.0050 1 en 218 n=26970 q05,q10,q50,q95 placebo [np.float64(-28.9), np.float64(-21.6), np.float64(1.5), np.float64(35.3)]
+vigor, Bna hasta 2023-01: -39.9 IC90 [-55.3,-15.5] IC95 [-57.9,-6.1] p1=0.0143 p2=0.0167 1 en 70 n=26970 q05,q10,q50,q95 placebo [np.float64(-28.9), np.float64(-21.5), np.float64(0.8), np.float64(34.6)]
+vigor, Bna hasta 2023-02: -42.6 IC90 [-57.5,-20.1] IC95 [-60.2,-12.5] p1=0.0062 p2=0.0079 1 en 162 n=26970 q05,q10,q50,q95 placebo [np.float64(-28.1), np.float64(-21.4), np.float64(0.5), np.float64(35.1)]
+vigor, Bna hasta 2023-03: -43.3 IC90 [-58.0,-20.9] IC95 [-60.7,-13.3] p1=0.0061 p2=0.0074 1 en 165 n=26970 q05,q10,q50,q95 placebo [np.float64(-28.4), np.float64(-21.3), np.float64(0.1), np.float64(34.8)]
+vigor, Bna hasta 2023-04: -38.1 IC90 [-54.3,-13.6] IC95 [-57.4,-4.8] p1=0.0164 p2=0.0232 1 en 61 n=26970 q05,q10,q50,q95 placebo [np.float64(-28.3), np.float64(-21.3), np.float64(-0.4), np.float64(35.5)]
+log ponderado: -30.6 IC90 [-47.0,-1.9] p1=0.0445 p2=0.0529
+cociente de totales: -27.4 IC90 [-46.0,-0.2] p1=0.0489 p2=0.0816
+pesos [0.137 0.13  0.733]
+BAQ 2023-07..2024-05 {'2023-07': 52, '2023-08': 40, '2023-09': 54, '2023-10': 54, '2023-11': 64, '2023-12': 54, '2024-01': 67, '2024-02': 56, '2024-03': 53, '2024-04': 56, '2024-05': 64}
+BAQ solo agosto 2023: -26.3 IC90 [-54.3,37.7] IC95 [-58.8,129.2] p1=0.1562 p2=0.4375 1 en 8 n=31 q05,q10,q50,q95 placebo [np.float64(-46.5), np.float64(-38.1), np.float64(16.1), np.float64(61.4)]
+BAQ dic23-ene24 (vigencia): 4.0 IC90 [-43.3,108.0] IC95 [-45.4,127.1] p1=0.4688 p2=0.8750 1 en 2 n=31 q05,q10,q50,q95 placebo [np.float64(-50.0), np.float64(-42.7), np.float64(7.9), np.float64(83.3)]
+Bna+Quibdo: -55.3 IC90 [-72.5,-25.6] IC95 [-75.2,-13.5] p1=0.0064 p2=0.0086 1 en 186 n=930 q05,q10,q50,q95 placebo [np.float64(-39.9), np.float64(-31.3), np.float64(-1.6), np.float64(62.4)]
+Quibdo renov 3m en vigor: -11.8 IC90 [-43.8,70.4] IC95 [-64.4,99.0] p1=0.4062 p2=0.6875 1 en 3 n=31 q05,q10,q50,q95 placebo [np.float64(-48.3), np.float64(-40.5), np.float64(-6.2), np.float64(56.8)]
+dif nacional 2003-2024 (meses distintos): 10 | 2025: {Period('2025-01', 'M'): 2.53, Period('2025-02', 'M'): 1.83, Period('2025-03', 'M'): 1.9, Period('2025-04', 'M'): 4.14, Period('2025-05', 'M'): 2.54, Period('2025-06', 'M'): 4.18}
+p exacto del log ponderado: 0.04449223239776056

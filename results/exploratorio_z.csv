@@ -1,0 +1,13 @@
+resultado,ventana,z,p_baja,p_2c
+homicidio,anuncio sep25-ene26,-0.74,0.323,0.581
+homicidio,firma oct25-ene26,-0.4,0.387,0.677
+homicidio,despues feb-ago26,3.72,1.0,0.032
+homicidio,despues sep-oct26,1.14,0.871,0.323
+homicidio 12 mayores,anuncio sep25-ene26,-0.9,0.308,0.462
+homicidio 12 mayores,firma oct25-ene26,-0.63,0.462,0.615
+homicidio 12 mayores,despues feb-ago26,3.65,1.0,0.077
+homicidio 12 mayores,despues sep-oct26,0.94,0.846,0.462
+extorsion,anuncio sep25-ene26,-0.44,0.226,0.581
+extorsion,firma oct25-ene26,-0.47,0.226,0.548
+extorsion,despues feb-ago26,-0.0,0.516,1.0
+extorsion,despues sep-oct26,0.42,0.548,0.839

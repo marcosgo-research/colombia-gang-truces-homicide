@@ -1,0 +1,6 @@
+The files in data/processed/ and results/ (except source code) are derived from the records "Homicidio" and
+"Extorsión" of the Ministerio de Defensa Nacional de Colombia, published in datos.gov.co under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0). The derived files keep that licence.
+Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Changes made: the event records were added up by municipality and month. The Ministry does not endorse this work.

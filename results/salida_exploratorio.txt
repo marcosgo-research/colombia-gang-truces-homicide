@@ -1,0 +1,46 @@
+               resultado              ventana     z  p_baja   p_2c
+0              homicidio  anuncio sep25-ene26 -0.74   0.323  0.581
+1              homicidio    firma oct25-ene26 -0.40   0.387  0.677
+2              homicidio    despues feb-ago26  3.72   1.000  0.032
+3              homicidio    despues sep-oct26  1.14   0.871  0.323
+4   homicidio 12 mayores  anuncio sep25-ene26 -0.90   0.308  0.462
+5   homicidio 12 mayores    firma oct25-ene26 -0.63   0.462  0.615
+6   homicidio 12 mayores    despues feb-ago26  3.65   1.000  0.077
+7   homicidio 12 mayores    despues sep-oct26  0.94   0.846  0.462
+8              extorsion  anuncio sep25-ene26 -0.44   0.226  0.581
+9              extorsion    firma oct25-ene26 -0.47   0.226  0.548
+10             extorsion    despues feb-ago26 -0.00   0.516  1.000
+11             extorsion    despues sep-oct26  0.42   0.548  0.839
+sacando una ciudad: tregua -11.5 a -7.6; despues 71.5 a 81.9
+resto del Atlantico por trimestre
+ 2022Q1    13.0
+2022Q2    11.0
+2022Q3    11.0
+2022Q4    31.0
+2023Q1    10.0
+2023Q2     9.0
+2023Q3    18.0
+2023Q4    13.0
+2024Q1    21.0
+2024Q2    15.0
+2024Q3    21.0
+2024Q4    21.0
+2025Q1    32.0
+2025Q2    23.0
+2025Q3    36.0
+2025Q4    40.0
+2026Q1    55.0
+2026Q2    46.0
+2026Q3    27.0
+2026Q4    11.0
+Freq: Q-DEC
+municipio
+BARANOA             42
+SABANALARGA         42
+SABANAGRANDE        26
+POLONUEVO           19
+JUAN DE ACOSTA      13
+REPELON             12
+PONEDERA             9
+PALMAR DE VARELA     6
+Name: cantidad, dtype: int64

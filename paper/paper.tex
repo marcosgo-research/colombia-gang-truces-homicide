@@ -1,0 +1,342 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english,spanish,es-tabla,es-noshorthands]{babel}
+\usepackage[margin=0.875in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+
+\title{Treguas entre bandas y homicidios en tres ciudades de Colombia:\\
+Buenaventura, Quibdó y Barranquilla}
+\author{Marcos Elías Gómez Osorio\\
+\small Investigador independiente, Barranquilla, Colombia\\
+\small Ingeniería de Sistemas\\
+\small ORCID: \url{https://orcid.org/0009-0004-7032-290X}}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Un mes después de que las dos principales bandas de Barranquilla firmaran una tregua, en octubre de 2025,
+el Gobierno informó una caída interanual de 57\,\% en los homicidios. Semanas antes, la Policía había atribuido a la tregua
+cerca de 17\,\% de la reducción de septiembre. Este estudio compara tres treguas urbanas (Buenaventura, 2022; Quibdó,
+2022; Barranquilla, 2025) con 31 municipios sin tregua urbana identificada, a partir de los registros mensuales del Ministerio
+de Defensa. En los primeros cinco meses, los homicidios quedaron 45\,\% por debajo de lo esperado en el promedio simple de las
+tres ciudades (intervalo de 90\,\%: $-61$ a $-21$; $p=0{,}005$, una cola, por aleatorización exacta). Ponderada por el tamaño de cada ciudad,
+la caída es de 31\,\% ($p=0{,}044$; $0{,}053$ con dos colas). Buenaventura sostiene el resultado: sin ella la caída estimada es de 26\,\% y no se
+distingue de la variación habitual ($p=0{,}11$). La de Barranquilla, 18\,\%, tampoco se distingue. La diferencia se reduce a
+21\,\% al ampliar la ventana a doce meses, y las treguas renovadas, junto con la del valle de Aburrá, dan una diferencia
+cercana a cero con un intervalo amplio ($-34$ a $+32$). Los datos son compatibles con una reducción inicial en el conjunto de casos,
+concentrada en uno de ellos; no prueban que cada tregua funcionara.
+\end{abstract}
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+\noindent This study compares three urban gang truces in Colombia (Buenaventura, 2022; Quibdó, 2022; Barranquilla,
+2025) with 31 municipalities without an identified urban truce, using monthly records from the Ministry of Defence. Over the
+first five months, homicides were 45\,\% below expectation in the simple average of the three cities (90\,\% interval: $-61$ to
+$-21$; one-sided exact randomization $p=0.005$). Weighted by each city's expected homicides, the drop is 31\,\% ($p=0.044$; $0.053$ two-sided).
+Buenaventura drives the result: without it the estimated drop is 26\,\% and is not distinguishable from usual variation
+($p=0.11$). Barranquilla's drop, 18\,\%, is not distinguishable either. The difference narrows to 21\,\% over twelve months,
+and renewed truces, pooled with the Aburrá Valley, show a difference near zero with a wide interval ($-34$ to $+32$). The data are consistent with an initial reduction across the cases as a group, concentrated in one of them; they do not show that each truce worked.
+\end{abstract}
+\end{otherlanguage}
+
+\noindent\textbf{Palabras clave:} treguas, bandas, homicidio, extorsión, paz urbana, Barranquilla.
+
+\section{Introducción}
+
+El 2 de octubre de 2025, los jefes de Los Costeños y Los Pepes firmaron en la cárcel La Picota una tregua \citep{blu2025}
+que duró hasta el 20 de enero de 2026 \citep{badillo2026}. Al cumplirse el primer mes, un delegado del Gobierno informó, con cifras del Ministerio
+de Defensa, 57\,\% menos homicidios y 84\,\% menos extorsiones que en octubre de 2024 \citep{heraldo2025mes}. El 9 de octubre, el
+comandante de la Policía Metropolitana había atribuido a la tregua entre 16 y 17\,\% de la reducción de septiembre, que fue de
+50\,\% en el área metropolitana frente a septiembre de 2024 \citep{emisora2025}. Las notas que recogen ambos balances no mencionan una comparación con ciudades sin tregua.
+
+La comparación es necesaria porque los homicidios de una ciudad cambian mucho de un mes a otro. En el área metropolitana de
+Barranquilla pasaron de 78 en enero de 2025 a 47 en febrero, sin tregua de por medio. Octubre de 2024, el mes que sirvió de
+referencia, fue además uno de los más violentos de ese año.
+
+La evidencia previa no es uniforme. En El Salvador, la tregua de 2012 se asoció con una tasa
+de homicidios cerca de 40\,\% menor durante 22 meses \citep{katz2016}. \citet{cruz2016} comparan ese caso con Medellín y
+sostienen que los pactos reducen homicidios cuando el Estado administra los incentivos y las bandas tienen mando
+suficiente para cumplir. Para Colombia, la Fundación Ideas para la Paz comparó periodos iguales antes y después de las
+treguas y halló 32\,\% menos homicidios en Buenaventura, 35\,\% menos en Quibdó y 8\,\% menos en el valle de Aburrá
+\citep{fip2024}. Ese
+ejercicio no usa ciudades de comparación y es anterior a la tregua de Barranquilla. Para los ceses que el Gobierno decretó con
+varios grupos armados en el primer semestre de 2023, \citet{mejia2026} no encuentran cambios en los homicidios y sí aumentos en
+formas de violencia menos visibles, como la extorsión. Su muestra excluye los municipios de más de 100\,000 habitantes, es
+decir, las ciudades donde ocurrieron las treguas entre bandas. Para
+Barranquilla, \citet{badillo2026} describen las series de homicidios y concluyen que la tregua no parece haberlos reducido, sin usar
+ciudades de comparación.
+
+Este estudio añade las ciudades de comparación y el caso de Barranquilla. En los primeros cinco meses, en el promedio de las tres ciudades,
+los homicidios cayeron más de lo habitual, pero la caída proviene sobre todo de
+Buenaventura y se reduce antes del año.
+
+\section{Las treguas y los datos}
+
+Se estudian las ciudades donde las bandas que pactaron mantenían una disputa activa. El mes de inicio
+(Tabla~\ref{tab:fechas}) es el primer mes calendario completo después del anuncio y se fijó con fuentes de prensa y de
+centros de estudio, no con la serie de homicidios. En Barranquilla se toma el anuncio y no la firma: Los
+Costeños comunicaron el 27 de agosto de 2025 un cese vigente desde el día 23 \citep{opinion2025}, y dos días después se informó la intención
+de Los Pepes de sumarse \citep{infobae2025}.
+
+\begin{table}[ht]
+\centering\small
+\caption{Treguas analizadas. El análisis principal usa las tres primeras filas.}
+\label{tab:fechas}
+\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Ciudad & Inicio & Primer mes & Final \\
+\midrule
+Buenaventura & entre agosto y octubre de 2022$^{a}$ & octubre de 2022 & abril de 2023$^{a}$ \\
+Quibdó & 16 de diciembre de 2022 & enero de 2023 & 2 de septiembre de 2024 \\
+Barranquilla (área metr.) & 27 de agosto de 2025 & septiembre de 2025 & 20 de enero de 2026 \\
+\midrule
+Buenaventura (renovada) & 4 de agosto de 2023 & septiembre de 2023 & 5 de febrero de 2025 \\
+Quibdó (renovada) & 13 de diciembre de 2024 & enero de 2025 & 31 de marzo de 2025 \\
+Valle de Aburrá & 1 de septiembre de 2022 & septiembre de 2022 & sin final identificado \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.95\linewidth}{\footnotesize $^{a}$ Las fuentes difieren. El inicio es el 28 de agosto o el 20 de septiembre según
+\citet{fip2024} y el 2 de octubre según \citet{silla2022}. \citet{espectador2023} sitúa la ruptura a comienzos de abril, aunque el
+26 de ese mes el Gobierno informó la renovación del pacto \citep{blu2023}. Otras fuentes: \citet{fip2024} para los inicios de 2022 en
+Quibdó y el valle de Aburrá; \citet{pulzo2023} para la segunda tregua de Buenaventura y \citet{wola2025} para su final; \citet{leapaz}
+para los finales de Quibdó; \citet{espectador2025} para su segunda tregua; \citet{badillo2026} para el final en Barranquilla. En
+diciembre de 2023 se informó el retiro de una de las bandas de la segunda tregua de Buenaventura \citep{rcn2023}. En el
+valle de Aburrá no había una disputa activa entre las bandas.}
+\end{table}
+
+La tregua de 2025 no fue el primer cese anunciado en Barranquilla. En agosto de 2023 los jefes de ambas bandas anunciaron uno de
+una semana \citep{tiempo2023}. En diciembre, un video atribuido a Los Costeños, sujeto a verificación según fuentes policiales,
+anunció otro hasta el 31 de enero de 2024, con Los Rastrojos Costeños y sin Los Pepes \citep{heraldo2023b}. El análisis principal
+usa la de 2025, la más larga de las tres y la que fijaba el plan antes de identificar las otras dos, y la
+sección~\ref{sec:debilita} muestra qué ocurre con las otras fechas.
+
+Los homicidios y las extorsiones provienen de los registros del Ministerio de Defensa en el portal de datos abiertos
+\citep{mindefensa_h,mindefensa_e}, con hechos hasta el 31 de octubre de 2026. El área metropolitana agrupa Barranquilla,
+Soledad, Malambo, Galapa y Puerto Colombia. La comparación la forman los 31 municipios fuera del Atlántico, del valle de
+Aburrá y de las ciudades con tregua que registraron al menos cinco homicidios al mes en promedio entre 2020 y 2025.
+
+Las cifras oficiales se revisan. Una copia archivada en julio de 2025 coincide con los datos actuales de 2024,
+pero los homicidios de enero a junio de 2025 subieron después entre 1,8 y 4,2\,\% en el total nacional. En la
+extorsión la discrepancia es mayor. El balance del primer mes de tregua comparó 143 denuncias en octubre de 2024 con 23 en
+octubre de 2025; los datos actuales registran 143 y 102, es decir, una caída de 29\,\% y no de 84\,\%. No se pudo
+establecer si la diferencia se debe a registros tardíos o a otra definición. Por esa razón no se interpretan los meses
+de septiembre y octubre de 2026, que parecen incompletos.
+
+\section{Método}
+
+Para cada ciudad $i$ con inicio en el mes $t_i$ se calcula el cambio entre los 24 meses previos y los cinco primeros meses
+de tregua, y se le resta el mismo cambio en las ciudades de comparación $C$:
+\begin{equation}
+\hat\theta_i=\ln\frac{\bar y_{i,\text{tregua}}}{\bar y_{i,\text{previo}}}-\ln\frac{\bar y_{C,\text{tregua}}}{\bar y_{C,\text{previo}}},
+\qquad \hat\theta=\tfrac13\textstyle\sum_i\hat\theta_i .
+\label{eq:ror}
+\end{equation}
+Las cifras del texto son $100\,(e^{\hat\theta}-1)$. La ventana de cinco meses cubre la tregua de
+Barranquilla desde el anuncio y se aplica a las tres ciudades sin mirar cuándo se rompió cada una. A cada total se le suma 0,5 para evitar el
+logaritmo de cero.
+
+Con tres ciudades tratadas, los errores estándar habituales no son fiables \citep{conley2011,mackinnon2020}. Se usa en su lugar la
+aleatorización: se asignan las tres fechas a todas las ternas posibles de municipios de comparación (26\,970) y se
+calcula qué proporción da una caída igual o mayor. El valor $p$ es de una cola, porque la hipótesis era una reducción; con dos
+colas el resultado principal es $p=0{,}007$. El plan fijó un umbral de 0,10 y un
+segundo análisis principal, el de los meses posteriores al final, con dos colas. Los intervalos de 90\,\% se obtienen de la misma
+distribución. La prueba supone que las ciudades con tregua y las de comparación son intercambiables; solo Bogotá y Cali tienen un
+volumen de homicidios comparable al de Barranquilla.
+
+El plan de análisis se escribió antes de estimar, pero no a ciegas. El primer análisis, solo de Barranquilla, con 30 municipios y 44
+meses previos, estimó una caída de 10,5\,\% ($p=0{,}39$) y solo podía distinguir caídas de 41\,\% o más; por eso se amplió a
+otras ciudades. Cuando se fijó la ampliación ya se conocían los totales trimestrales de Buenaventura y Quibdó. Después de ver los
+resultados se añadieron la ruptura de Buenaventura en 2023, las treguas renovadas por separado, los meses en vigor, las fechas de
+2023 en Barranquilla y la enumeración exacta. El análisis principal no cambió. Las versiones del plan se conservan en el
+repositorio.
+
+\section{Resultados}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figs/tres_ciudades.pdf}
+\caption{Homicidios mensuales en las ciudades con tregua y en los 31 municipios de comparación, con la media de los 24
+meses previos igual a 100. La franja marca los cinco meses analizados. (a) Buenaventura, desde octubre de 2022. (b)
+Quibdó, desde enero de 2023. (c) Área metropolitana de Barranquilla, desde septiembre de 2025.}
+\label{fig:ciudades}
+\end{figure}
+
+En los primeros cinco meses de tregua, los homicidios quedaron 45\,\% por debajo de lo esperado en el promedio simple de las tres
+ciudades (Tabla~\ref{tab:res}). Una de cada 190 asignaciones placebo, aproximadamente, produce una caída igual o mayor. Si
+cada ciudad pesa según sus homicidios esperados, la caída es de 31\,\% ($p=0{,}044$). En total hubo 353 homicidios frente a unos 486 esperados, 27\,\% menos; esta
+cifra difiere de la anterior porque compara las sumas y no promedia logaritmos. Barranquilla reúne casi tres cuartas partes de
+los esperados.
+
+El promedio reúne tres historias distintas (Figura~\ref{fig:ciudades}). En Buenaventura los homicidios pasaron de 15 en agosto de
+2022 a 1 en septiembre, y hubo 20 en los cinco meses siguientes, 70\,\% menos de lo
+esperado. La caída empezó a fines de agosto, antes de algunas de las fechas que las fuentes dan para el pacto. En Quibdó la caída
+estimada es de 34\,\%, con 42 homicidios y mucha variación mensual. En Barranquilla hubo 291, 18\,\% menos, y 7 de los 31 municipios de comparación muestran una caída al menos igual. La prueba conjunta permite rechazar que no
+pasara nada en ninguna ciudad; no permite afirmar que la tregua redujera los homicidios en cada una.
+
+\begin{table}[ht]
+\centering\small
+\caption{Cambio en los homicidios y en las denuncias de extorsión frente a las ciudades de comparación. Intervalos y valores $p$ (una cola, caída) por
+aleatorización exacta. Fuente: \texttt{results/tabla\_final.csv}.}
+\label{tab:res}
+\begin{tabular}{@{}lrcr@{}}
+\toprule
+Análisis & Cambio, \% & Intervalo de 90\,\% & $p$ \\
+\midrule
+\textbf{Principal: tres ciudades, 5 meses} & $\mathbf{-45}$ & $[-61,\,-21]$ & 0,005 \\
+Buenaventura & $-70$ & $[-81,\,-45]$ & 0,063 \\
+Quibdó & $-34$ & $[-73,\,+41]$ & 0,125 \\
+Barranquilla & $-18$ & $[-41,\,+21]$ & 0,250 \\
+\midrule
+Ponderado por homicidios esperados & $-31$ & $[-47,\,-2]$ & 0,044 \\
+Sin Buenaventura & $-26$ & $[-53,\,+13]$ & 0,112 \\
+Ventana de 9 meses & $-24$ & $[-45,\,+1]$ & 0,059 \\
+Ventana de 12 meses & $-21$ & $[-41,\,+4]$ & 0,083 \\
+Todo el tiempo en vigor & $-43$ & $[-58,\,-21]$ & 0,006 \\
+Treguas renovadas y valle de Aburrá & $-4$ & $[-34,\,+32]$ & 0,403 \\
+\midrule
+Extorsión (denuncias), 5 meses & $-18$ & $[-50,\,+14]$ & 0,131 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La caída se reduce con el tiempo: 49\,\% en los primeros tres meses, 24\,\% en nueve y 21\,\% en doce. Parte de esa
+reducción es esperable, porque las ventanas largas incluyen meses posteriores a la ruptura en Buenaventura y al
+vencimiento en Barranquilla. Si se cuentan solo los meses en vigor de cada tregua, la caída estimada es de 43\,\%.
+
+En Barranquilla los homicidios subieron de 40 en octubre de 2025 a 90 en enero de 2026. De estos, 53 ocurrieron hasta el día 20,
+con la tregua aún vigente, y 37 después. Entre febrero y agosto de 2026 hubo 711, frente a 446 en los mismos meses de 2025.
+
+Frente a las ciudades de comparación, los homicidios posteriores al final (febrero de 2025 en Buenaventura, septiembre de 2024 en
+Quibdó y febrero de 2026 en Barranquilla; filas ``Final'' de
+\texttt{results/tabla\_final.csv}, ventanas de 5, 3 y 5 meses) superan en 36\,\% a los de los últimos cinco meses de tregua, con signo contrario en Quibdó
+($-22$\,\%). La diferencia no se distingue de la variación habitual ($p=0{,}14$, dos colas). Si se añade la ruptura de Buenaventura
+en 2023, es de 64\,\% ($p=0{,}016$, dos colas). No cabe leerla como efecto del final: en Buenaventura a comienzos de 2025 y en
+Barranquilla la violencia había aumentado antes de la fecha formal, y es posible que ese aumento llevara a la ruptura.
+
+Las denuncias de extorsión quedaron 18\,\% por debajo de lo esperado, sin distinguirse de la variación habitual. Una baja
+en las denuncias tampoco equivale a una baja en el delito.
+
+\section{Qué debilita el resultado}\label{sec:debilita}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=5.5in]{figs/especificaciones.pdf}
+\caption{Estimación e intervalo de 90\,\% según la especificación. El análisis principal aparece en color. ``Previo'' es la
+duración del periodo de referencia.}
+\label{fig:spec}
+\end{figure}
+
+La primera objeción es que las treguas suelen pactarse tras un pico de violencia, que podría ceder por sí solo. En
+Buenaventura los homicidios de abril a julio de 2022 ya eran menores (entre 7 y 12 al mes), aunque en agosto volvieron a 15. Si se
+adelanta seis meses la fecha de inicio en las tres ciudades, aparece una caída de 13\,\% ($p=0{,}22$), mucho menor que la
+principal. Con un
+periodo de referencia de solo seis meses, que descarta los picos anteriores, la estimación es de 34\,\%
+($p=0{,}036$). Al comparar con municipios que tenían una trayectoria reciente parecida, es de 38\,\% (cálculo de la segunda verificación, con otro método, en \texttt{results/verificacion\_v2/}). La regresión a la
+media explicaría entonces una parte de la caída, no toda (Figura~\ref{fig:spec}).
+
+La elección de las fechas también pesa. Si en Barranquilla se cuenta desde la firma y no desde el anuncio, la caída de la ciudad es de
+14\,\% y la del promedio, de 44,5\,\%. Si se aplica la misma regla a los ceses de 2023, el promedio pasa a $-41$\,\% (agosto) y a
+$-39$\,\% (diciembre). Es una comprobación limitada, porque ambos ceses fueron cortos y casi toda la ventana de cinco meses queda después
+de su final. Las treguas renovadas de Buenaventura y Quibdó, junto con la del valle de Aburrá, dan una diferencia de $-4$\,\%, que no se
+distingue de cero. En las
+renovadas el periodo de referencia incluye meses de la tregua anterior, lo que dificulta ver una caída. Aun así, el
+resultado principal no debe extenderse a cualquier tregua.
+
+Quedan cinco límites que estos datos no resuelven. Los operativos policiales coincidieron con las treguas y no se pueden separar
+de ellas; en Barranquilla, la Policía atribuyó a su trabajo la mayor parte de la reducción de septiembre
+\citep{emisora2025}. Según la clasificación de la segunda verificación, doce de los 31 municipios de
+comparación estaban expuestos a los ceses nacionales de 2023, aunque sin ellos la estimación no cambia ($-45$\,\%). El registro no
+identifica al autor, por lo que no se sabe si bajaron los homicidios entre las bandas firmantes. Tampoco incluye las desapariciones, y \citet{cruz2016}
+subrayan que en estos pactos importa la visibilidad de la violencia. Por último, la búsqueda de
+treguas en otras ciudades se hizo en prensa, y un pacto no publicado en un municipio de comparación podría sesgar la
+estimación.
+
+\section{Discusión}
+
+La cifra de 57\,\% que se difundió en Barranquilla se reproduce casi igual con los datos actuales (56\,\%: 40 homicidios frente a 91; el balance contó 39),
+pero compara un mes bajo con uno de los más altos del año anterior. Frente a otras ciudades, en los cinco meses analizados, la
+diferencia es de 18\,\%, dentro de lo que una ciudad cambia sin tregua. Eso tampoco prueba que el acuerdo fuera inútil: con una
+sola ciudad, un efecto de 20\,\% pasa inadvertido.
+
+En los tres casos los homicidios quedaron por debajo de lo esperado en los primeros meses, sobre todo en Buenaventura. Los datos
+no permiten atribuir esa diferencia a los pactos ni saber si se habría mantenido sin las rupturas: es de 21\,\% a doce meses y de
+43\,\% si solo se cuentan los meses en vigor. Para una alcaldía, la consecuencia práctica es comparar con otras ciudades y
+esperar a que las cifras se consoliden.
+
+Sigue abierto por qué Buenaventura se aparta de las demás. La explicación de \citet{cruz2016}, que depende del mando interno
+de las bandas, es una candidata, pero contrastarla exige datos sobre las organizaciones y no solo sobre las víctimas.
+
+\section*{Datos y código}
+El código, los paneles mensuales, los resultados, las versiones del plan y las verificaciones están en
+\url{https://github.com/marcosgo-research/colombia-gang-truces-homicide} (versión 1.0: \url{https://doi.org/10.5281/zenodo.25248325}). Los datos originales son públicos (CC BY-SA 4.0).
+
+\section*{Agradecimientos y uso de inteligencia artificial}
+Los análisis se ejecutaron y registraron con OpenResearch \citep{openresearch}. El código, las verificaciones y la
+redacción se realizaron con asistencia de modelos de lenguaje (Claude, de Anthropic).
+
+\begin{thebibliography}{99}\small
+\bibitem[alphaXiv(2026)]{openresearch} alphaXiv. (2026). OpenResearch: The local-first harness and workspace for research
+agents. \url{https://github.com/alphaXiv/OpenResearch}
+\bibitem[Badillo y Trejos(2026)]{badillo2026} Badillo Sarmiento, R. y Trejos Rosero, L. F. (6 de marzo de 2026). La paz total del
+Atlántico se quedó solo en Barranquilla. \emph{La Silla Vacía}. \url{https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/la-paz-total-del-atlantico-se-quedo-solo-en-barranquilla/}
+\bibitem[Blu Radio(2023)]{blu2023} Blu Radio. (26 de abril de 2023). Las bandas Shotas y Espartanos renuevan el `Pacto por la vida' en
+Buenaventura. \url{https://www.bluradio.com/nacion/las-bandas-shotas-y-espartanos-renuevan-el-pacto-por-la-vida-en-buenaventura-rg10}
+\bibitem[Blu Radio(2025)]{blu2025} Blu Radio. (2 de octubre de 2025). Líderes de las bandas `Los Costeños' y `Los Pepes'
+firman nuevo cese al fuego hasta enero de 2026. \url{https://www.bluradio.com/regiones/caribe/lideres-de-las-bandas-los-costenos-y-los-pepes-firman-nuevo-cese-al-fuego-hasta-enero-de-2026-rg10}
+\bibitem[Conley y Taber(2011)]{conley2011} Conley, T. G. y Taber, C. R. (2011). Inference with ``difference in differences''
+with a small number of policy changes. \emph{Review of Economics and Statistics}, 93(1), 113--125. \url{https://doi.org/10.1162/rest_a_00049}
+\bibitem[Cruz y Durán-Martínez(2016)]{cruz2016} Cruz, J. M. y Durán-Martínez, A. (2016). Hiding violence to deal with the
+state: Criminal pacts in El Salvador and Medellin. \emph{Journal of Peace Research}, 53(2), 197--210. \url{https://doi.org/10.1177/0022343315626239}
+\bibitem[El Espectador(2023)]{espectador2023} El Espectador. (21 de abril de 2023). A Buenaventura volvieron los homicidios y las
+disputas en medio de la `paz total'. \url{https://www.elespectador.com/judicial/a-buenaventura-volvieron-los-homicidios-y-las-disputas-en-medio-de-la-paz-total/}
+\bibitem[El Espectador(2025)]{espectador2025} El Espectador. (31 de enero de 2025). Bandas de Quibdó anuncian extensión del cese al
+fuego por dos meses más. \url{https://www.elespectador.com/colombia-20/paz-y-memoria/petro-y-paz-urbana-en-quibdo-bandas-anuncian-extension-del-cese-al-fuego/}
+\bibitem[El Heraldo(2023)]{heraldo2023b} El Heraldo. (14 de diciembre de 2023). Nuevo cese de actos criminales anuncian
+Costeños y Rastrojos Costeños. \url{https://www.elheraldo.co/judicial/2023/12/14/nuevo-cese-de-actos-criminales-anuncian-costenos-y-rastrojos-costenos-1055201/}
+\bibitem[El Heraldo(2025)]{heraldo2025mes} El Heraldo. (3 de noviembre de 2025). Un mes de tregua `Pepes'-`Costeños': el
+homicidio y la extorsión bajan. \url{https://www.elheraldo.co/judicial/2025/11/03/un-mes-de-tregua-pepes-costenos-el-homicidio-y-la-extorsion-se-reducen/}
+\bibitem[El Tiempo(2023)]{tiempo2023} El Tiempo. (3 de agosto de 2023). Atención: cabecillas de `Los Costeños' y `Los Pepes' anuncian tregua en
+Barranquilla. \url{https://www.eltiempo.com/unidad-investigativa/barranquilla-cabecillas-de-los-costenos-y-los-pepes-anuncian-tregua-792829}
+\bibitem[Emisora Atlántico(2025)]{emisora2025} Emisora Atlántico. (9 de octubre de 2025). Solo el 17\,\% de la disminución de homicidios se
+debe a la tregua entre `Los Costeños' y `Los Pepes': Policía. \url{https://emisoraatlantico.com.co/judiciales/solo-el-17-de-la-disminucion-de-homicidios-se-debe-a-la-tregua-entre-los-costenos-y-los-pepes-policia/}
+\bibitem[FIP(2024)]{fip2024} Fundación Ideas para la Paz (Tobo, Preciado, Miranda y Uran). (11 de junio de 2024). Las treguas de la paz urbana y su impacto en la seguridad.
+\url{https://ideaspaz.org/publicaciones/opinion/2024-06/las-treguas-de-la-paz-urbana-y-su-impacto-en-la-seguridad}
+\bibitem[Infobae(2025)]{infobae2025} Infobae. (29 de agosto de 2025). Los Pepes y Los Costeños avanzan hacia una tregua en
+Atlántico durante 90 días. \url{https://www.infobae.com/colombia/2025/08/29/los-pepes-y-los-costenos-avanzan-hacia-una-tregua-en-atlantico-durante-90-dias/}
+\bibitem[Katz et~al.(2016)]{katz2016} Katz, C. M., Hedberg, E. C. y Amaya, L. E. (2016). Gang truce for violence prevention,
+El Salvador. \emph{Bulletin of the World Health Organization}, 94(9), 660--666A. \url{https://doi.org/10.2471/BLT.15.166314}
+\bibitem[La Silla Vacía(2022)]{silla2022} La Silla Vacía. (11 de noviembre de 2022). Buenaventura celebra el primer mes de paz en
+mucho tiempo. \url{https://www.lasillavacia.com/historias/silla-nacional/buenaventura-celebra-el-primer-mes-de-paz-en-mucho-tiempo/}
+\bibitem[LeaPaz(s.\,f.)]{leapaz} LeaPaz. (s.\,f.). Quibdó: bandas criminales. \url{https://leapaz.org/quibdo-bandas-criminales/}
+\bibitem[MacKinnon y Webb(2020)]{mackinnon2020} MacKinnon, J. G. y Webb, M. D. (2020). Randomization inference for
+difference-in-differences with few treated clusters. \emph{Journal of Econometrics}, 218(2), 435--450. \url{https://doi.org/10.1016/j.jeconom.2020.04.024}
+\bibitem[Mejía et~al.(2026)]{mejia2026} Mejía, D., Rivera, A. F. y Vargas, J. F. (2026). Paz Total? How ceasefires backfire.
+\emph{Documentos CEDE}, 2026-32, Universidad de los Andes. \url{https://ideas.repec.org/p/col/000089/023005.html}
+\bibitem[Ministerio de Defensa(2026a)]{mindefensa_h} Ministerio de Defensa Nacional. (2026a). Homicidio [datos, actualización
+del 17 de noviembre de 2026]. \url{https://www.datos.gov.co/d/m8fd-ahd9}
+\bibitem[Ministerio de Defensa(2026b)]{mindefensa_e} Ministerio de Defensa Nacional. (2026b). Extorsión [datos, actualización
+del 17 de noviembre de 2026]. \url{https://www.datos.gov.co/d/q2ib-t9am}
+\bibitem[Noticias RCN(2023)]{rcn2023} Noticias RCN. (17 de diciembre de 2023). `Shottas' y `Espartanos' rompieron la tregua en
+Buenaventura: la población está preocupada. \url{https://www.noticiasrcn.com/colombia/shotas-y-espartanos-rompieron-la-tregua-en-buenaventura-460998}
+\bibitem[Opinión Caribe(2025)]{opinion2025} Opinión Caribe. (27 de agosto de 2025). `Los Costeños' anuncian cese temporal de
+homicidios y extorsión en Barranquilla y Atlántico. \url{https://www.opinioncaribe.com/2025/08/27/los-costenos-anuncian-cese-temporal-de-homicidios-y-extorsion-en-barranquilla-y-atlantico/}
+\bibitem[Pulzo(2023)]{pulzo2023} Pulzo. (4 de septiembre de 2023). `Shottas' y `Espartanos' amplían tregua de paz por dos meses más en
+Buenaventura. \url{https://www.pulzo.com/nacion/en-buenaventura-bandas-criminales-amplian-tregua-hasta-4-noviembre-PP3013738A}
+\bibitem[WOLA(2025)]{wola2025} Washington Office on Latin America. (2025). Propelling Buenaventura's urban peace.
+\url{https://www.wola.org/analysis/propelling-buenaventuras-urban-peace/}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,13 @@
+res,ventana,z,p_baja,p_alta,p_2c
+homicidio,anuncio,-0.74,0.323,0.71,0.581
+homicidio,firma,-0.4,0.387,0.645,0.677
+homicidio,despues,3.72,1.0,0.032,0.032
+homicidio,sepoct26,1.14,0.871,0.161,0.323
+homicidio 12,anuncio,-0.9,0.308,0.769,0.462
+homicidio 12,firma,-0.63,0.462,0.615,0.615
+homicidio 12,despues,3.65,1.0,0.077,0.077
+homicidio 12,sepoct26,0.94,0.846,0.231,0.462
+extorsion,anuncio,-0.44,0.226,0.806,0.581
+extorsion,firma,-0.47,0.226,0.806,0.548
+extorsion,despues,-0.0,0.516,0.516,1.0
+extorsion,sepoct26,0.42,0.581,0.452,0.774

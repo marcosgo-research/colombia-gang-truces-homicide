@@ -1,0 +1,125 @@
+=== 1. Tendencia previa (log BAQ/pool lineal en 2022-01..2025-08)
+  homicidio anuncio: cambio con tendencia extrapolada -23.6%  (pendiente relativa +8.4%/anio, ee ~2.4 pp)
+  homicidio despues: cambio con tendencia extrapolada +42.5%  (pendiente relativa +8.4%/anio, ee ~2.4 pp)
+  extorsion anuncio: cambio con tendencia extrapolada -53.6%  (pendiente relativa +34.3%/anio, ee ~6.9 pp)
+  extorsion despues: cambio con tendencia extrapolada -48.6%  (pendiente relativa +34.3%/anio, ee ~6.9 pp)
+homicidio medias mensuales por anio (2025 = ene-ago):
+        BAQ   pool  ratio_x1000
+y                             
+2018  41.5  452.5         91.7
+2019  38.4  442.5         86.8
+2020  40.6  426.2         95.2
+2021  52.9  484.1        109.3
+2022  50.9  471.5        108.0
+2023  56.4  485.2        116.3
+2024  71.0  489.6        145.0
+2025  65.5  503.9        130.0
+extorsion medias mensuales por anio (2025 = ene-ago):
+         BAQ   pool  ratio_x1000
+y                              
+2018   11.5  295.8         38.9
+2019   16.8  352.4         47.5
+2020   14.6  404.6         36.0
+2021   19.8  426.6         46.5
+2022   50.5  461.5        109.4
+2023  107.8  491.7        219.2
+2024  113.8  642.6        177.0
+2025   99.1  569.5        174.1
+=== 2. Sensibilidad al previo (regresion a la media)
+  homicidio previo 2022-01..2025-08 (plan): tregua -10.5%  despues +73.9%
+  homicidio previo 2024-09..2025-08 (corto): tregua -22.8%  despues +49.9%
+  homicidio previo 2025-01..2025-08: tregua -14.2%  despues +66.7%
+  homicidio previo 2023-01..2025-08: tregua -14.6%  despues +66.0%
+  homicidio previo 2022-01..2024-07 (sin pico): tregua -3.5%  despues +87.6%
+  homicidio previo 2018-01..2025-08: tregua +1.2%  despues +96.5%
+  extorsion previo 2022-01..2025-08 (plan): tregua -22.7%  despues -0.1%
+  extorsion previo 2024-09..2025-08 (corto): tregua -24.1%  despues -2.0%
+  extorsion previo 2025-01..2025-08: tregua -24.0%  despues -1.8%
+  extorsion previo 2023-01..2025-08: tregua -30.3%  despues -10.0%
+  extorsion previo 2022-01..2024-07 (sin pico): tregua -21.7%  despues +1.1%
+  extorsion previo 2018-01..2025-08: tregua +14.1%  despues +47.3%
+  comparacion = pais sin Atlantico, anuncio: -9.0%
+  comparacion = pais sin Atlantico, despues: +67.4%
+=== 3. Placebos temporales: dependencia, centrado, hueco
+  homicidio anuncio: n=80 media placebos +9.6% sd 0.119 pos 0.72 AC1 0.90 n_ef~4 | no solapados n=16 p_baja 0.059 p_alta 1.000 p2c 0.353 | centrados p_baja 0.025 p_alta 0.988 p2c 0.086
+  homicidio despues: n=78 media placebos +10.4% sd 0.111 pos 0.81 AC1 0.94 n_ef~2 | no solapados n=12 p_baja 1.000 p_alta 0.077 p2c 0.077 | centrados p_baja 1.000 p_alta 0.013 p2c 0.013 | con hueco 5m n=73 p_alta 0.014 p2c 0.014 max +46.0%
+  extorsion anuncio: n=80 media placebos +38.4% sd 0.488 pos 0.78 AC1 0.97 n_ef~1 | no solapados n=16 p_baja 0.118 p_alta 0.941 p2c 0.529 | centrados p_baja 0.074 p_alta 0.938 p2c 0.259
+  extorsion despues: n=78 media placebos +43.2% sd 0.496 pos 0.79 AC1 0.98 n_ef~1 | no solapados n=12 p_baja 0.308 p_alta 0.769 p2c 1.000 | centrados p_baja 0.215 p_alta 0.797 p2c 0.443 | con hueco 5m n=73 p_alta 0.824 p2c 1.000 max +372.5%
+=== 4. Placebos espaciales: tamano de los donantes y ruido
+                        rr_tregua_%  hom_mes_previo
+SAN ANDRES DE TUMACO          -57.9             8.3
+CIENAGA                       -46.3             7.2
+BUENAVENTURA                  -41.3             9.8
+GUADALAJARA DE BUGA           -37.1             6.8
+MONTERIA                      -36.3             6.1
+CARTAGO                       -32.5             8.5
+SANTA MARTA                   -30.9            16.0
+QUIBDO                        -30.7            11.2
+SINCELEJO                     -18.8             7.3
+NEIVA                         -18.3             7.3
+CARTAGENA DE INDIAS           -15.2            30.9
+MEDELLIN                      -10.0            28.4
+PEREIRA                        -9.2            12.3
+BOGOTA D.C.                    -5.9            93.5
+VALLEDUPAR                     -5.0            10.2
+POPAYAN                         0.0             5.8
+JAMUNDI                         2.0             9.7
+BUCARAMANGA                    10.3            10.3
+TULUA                          13.5             8.4
+SANTANDER DE QUILICHAO         13.7            11.5
+CUCUTA                         13.8            23.7
+SOACHA                         14.3            13.4
+BARRANCABERMEJA                14.5            10.9
+CALI                           19.5            81.8
+ZONA BANANERA                  23.0             6.2
+VILLAVICENCIO                  28.7             9.8
+ARMENIA                        34.9             6.7
+IBAGUE                         42.9             6.2
+RIOHACHA                       51.1             6.7
+PALMIRA                        73.4            11.4
+  corr(|placebo|, 1/sqrt(tamano)) = 0.33
+  despues: placebos con |.| >= BAQ (0.553): {'SAN ANDRES DE TUMACO': np.float64(-55.9), 'MONTERIA': np.float64(-51.9)}
+  k=15 anuncio: -13.1% p_baja 0.250 p_alta 0.812 p2c 0.438
+  k=15 despues: +70.1% p_baja 1.000 p_alta 0.062 p2c 0.062
+  k=20 anuncio: -10.7% p_baja 0.333 p_alta 0.714 p2c 0.714
+  k=20 despues: +72.0% p_baja 1.000 p_alta 0.048 p2c 0.095
+  k=25 anuncio: -9.7% p_baja 0.423 p_alta 0.615 p2c 0.808
+  k=25 despues: +74.3% p_baja 1.000 p_alta 0.038 p2c 0.077
+  k=30 anuncio: -10.5% p_baja 0.387 p_alta 0.645 p2c 0.774
+  k=30 despues: +73.9% p_baja 1.000 p_alta 0.032 p2c 0.097
+  k=35 anuncio: -10.7% p_baja 0.361 p_alta 0.667 p2c 0.750
+  k=35 despues: +72.6% p_baja 0.972 p_alta 0.056 p2c 0.111
+  k=40 anuncio: -10.6% p_baja 0.341 p_alta 0.683 p2c 0.732
+  k=40 despues: +71.6% p_baja 0.976 p_alta 0.049 p2c 0.098
+  k=50 anuncio: -10.0% p_baja 0.392 p_alta 0.627 p2c 0.784
+  k=50 despues: +73.0% p_baja 0.980 p_alta 0.039 p2c 0.118
+  placebos solo donantes >=20/mes (n=5) anuncio: p_baja 0.333 p_alta 0.833 p2c 0.667
+  placebos solo donantes >=20/mes (n=5) despues: p_baja 1.000 p_alta 0.167 p2c 0.167
+=== 5. Potencia / efecto minimo detectable (ventana tregua sep25-ene26, previo largo)
+  homicidio: est -10.5% | umbral 1 cola espacial -41.3% temporal -5.1% -> ambos -41.3% | umbral 2 colas ambos -42.3% | sd Poisson 0.062 sd placebos temporales 0.119
+     MDE (1 cola, ruido Poisson): 50% potencia -41.3%, 80% potencia -44.3%
+     MDE (2 colas, ruido Poisson): 50% potencia -42.3%, 80% potencia -45.2%
+     MDE (1 cola, ruido empirica): 50% potencia -41.3%, 80% potencia -46.9%
+     MDE (2 colas, ruido empirica): 50% potencia -42.3%, 80% potencia -47.8%
+  extorsion: est -22.7% | umbral 1 cola espacial -47.7% temporal -17.3% -> ambos -47.7% | umbral 2 colas ambos -68.3% | sd Poisson 0.050 sd placebos temporales 0.491
+     MDE (1 cola, ruido Poisson): 50% potencia -47.7%, 80% potencia -49.9%
+     MDE (2 colas, ruido Poisson): 50% potencia -68.3%, 80% potencia -69.6%
+     MDE (1 cola, ruido empirica): 50% potencia -47.7%, 80% potencia -65.4%
+     MDE (2 colas, ruido empirica): 50% potencia -68.3%, 80% potencia -79.0%
+=== 6. Sicariato corregido por la recodificacion de 2026 (GAO)
+  sicariato anuncio: vs sicariato donantes -7.9% | vs homicidio total donantes -4.3%
+  sicariato despues: vs sicariato donantes +111.1% | vs homicidio total donantes +93.8%
+=== 7. Resto del Atlantico antes de la tregua
+  resto Atlantico por anio, ene-ago: {'2018': 30, '2019': 27, '2020': 23, '2021': 49, '2022': 32, '2023': 31, '2024': 54, '2025': 76, '2026': 122}
+  resto Atlantico por anio, completo: {'2018': 49, '2019': 48, '2020': 32, '2021': 63, '2022': 66, '2023': 50, '2024': 78, '2025': 131, '2026': 139}
+  mensual 2025-01..2026-10: {'2025-01': 12, '2025-02': 8, '2025-03': 12, '2025-04': 7, '2025-05': 9, '2025-06': 7, '2025-07': 9, '2025-08': 12, '2025-09': 15, '2025-10': 11, '2025-11': 15, '2025-12': 14, '2026-01': 15, '2026-02': 18, '2026-03': 22, '2026-04': 20, '2026-05': 16, '2026-06': 10, '2026-07': 13, '2026-08': 8, '2026-09': 6, '2026-10': 11}
+  2024-01..2024-08: 54 en 8m (6.75/m) vs 2025-01..2025-08: 76 en 8m (9.50/m): razon 1.41, p una cola 0.0325
+  2022-01..2024-08: 170 en 32m (5.31/m) vs 2024-09..2025-08: 100 en 12m (8.33/m): razon 1.57, p una cola 0.0003
+  2022-01..2023-12: 116 en 24m (4.83/m) vs 2025-01..2025-08: 76 en 8m (9.50/m): razon 1.97, p una cola 0.0000
+  tendencia log(resto/pool) 2022-01..2025-08: +22.0%/anio
+  Poisson tendencia relativa resto: +23.5%/anio, z=3.08 (cuasi-Poisson, phi=1.36)
+  Poisson tendencia relativa BAQ homicidio: +9.1%/anio, z=3.57 (cuasi-Poisson, phi=1.74)
+=== 8. SC: residuos del ajuste previo por semestre
+{'2022a': 0.013, '2022b': -0.103, '2023a': 0.083, '2023b': -0.053, '2024a': 0.005, '2024b': 0.135, '2025a': -0.072, '2025b': -0.022}
+=== 9. Multiplicidad
+  p-valores en estimaciones.csv: 192; <=0.10: 28

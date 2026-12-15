@@ -1,0 +1,306 @@
+===== H (346287, 11)
+  fecha_hecho: nunique=8705 lens={23: 346287}
+  cod_depto: nunique=33 lens={2: 346287}
+  departamento: nunique=33 lens={4: 8742, 5: 37805, 6: 36038, 7: 29182, 8: 8486, 9: 97270, 10: 5362, 11: 30351}
+  cod_muni: nunique=1108 lens={5: 346287}
+  municipio: nunique=1024 lens={3: 21, 4: 38586, 5: 25130, 6: 36906, 7: 53020, 8: 45838, 9: 22362, 10: 16984}
+  zona: nunique=2 lens={5: 106923, 6: 239364}
+  sexo: nunique=4 lens={8: 27698, 9: 318462, 10: 125, 14: 2}
+  arma_medio: nunique=44 lens={0: 343, 5: 14, 6: 80, 7: 5, 8: 94, 9: 577, 10: 46, 11: 186}
+  _modalidad_presunta: nunique=70 lens={0: 2424, 5: 74741, 6: 16940, 8: 28589, 9: 151365, 10: 1742, 11: 219, 12: 27900}
+  spoa_caracterizacion: nunique=2 lens={11: 1932, 32: 344355}
+  cantidad: nunique=11 lens={1: 346284, 2: 3}
+===== E (133833, 6)
+  fecha_hecho: nunique=8445 lens={23: 133833}
+  cod_depto: nunique=33 lens={2: 133833}
+  departamento: nunique=33 lens={4: 7549, 5: 17672, 6: 13877, 7: 9437, 8: 3661, 9: 37859, 10: 1963, 11: 18907}
+  cod_muni: nunique=1091 lens={5: 133833}
+  municipio: nunique=1006 lens={3: 24, 4: 7415, 5: 11330, 6: 15336, 7: 17782, 8: 19603, 9: 7646, 10: 5318}
+  cantidad: nunique=1 lens={1: 133833}
+===== O (326144, 8)
+  FECHA HECHO: nunique=8217 lens={10: 326144}
+  COD_DEPTO: nunique=33 lens={2: 326144}
+  DEPARTAMENTO: nunique=33 lens={4: 8187, 5: 35044, 6: 34366, 7: 27438, 8: 8001, 9: 91417, 10: 4940, 11: 28772}
+  COD_MUNI: nunique=1101 lens={5: 326144}
+  MUNICIPIO: nunique=1035 lens={3: 21, 4: 36665, 5: 23884, 6: 34876, 7: 49561, 8: 43902, 9: 26797, 10: 16073}
+  ZONA: nunique=2 lens={5: 99494, 6: 226650}
+  SEXO: nunique=4 lens={8: 26271, 9: 299750, 10: 122, 14: 1}
+  CANTIDAD: nunique=18 lens={1: 326133, 2: 11}
+H date formats sample {23: 346287} 2003-01-01T00:00:00.000 2026-10-31T00:00:00.000
+  non-midnight times: 0
+E date formats sample {23: 133833} 2003-01-01T00:00:00.000 2026-10-31T00:00:00.000
+  non-midnight times: 0
+O date formats sample {10: 326144} 01/01/2003 31/12/2024
+H cantidad NaN 0 value counts {1: 345682, 2: 563, 3: 25, 4: 6, 5: 4, 7: 1, 8: 1, 9: 2, 10: 1, 14: 1, 38: 1}
+E cantidad NaN 0 value counts {1: 133833}
+O cantidad NaN 0 value counts {1: 324629, 2: 1340, 3: 102, 4: 29, 5: 18, 6: 6, 7: 4, 8: 4, 9: 1, 10: 1, 12: 2, 13: 1, 14: 1, 15: 2, 16: 1, 17: 1, 21: 1, 25: 1}
+H cod_muni len {5: 346287} cod_depto len {2: 346287}
+  muni not starting with depto: 0
+  Atlantico codes: {'08001': 8674, '08758': 3513, '08433': 814, '08638': 357, '08296': 231, '08078': 226, '08573': 209, '08634': 133, '08421': 124, '08685': 71, '08606': 67, '08520': 63, '08372': 61, '08560': 56, '08558': 51, '08832': 49, '08137': 31, '08436': 31, '08141': 28, '08549': 20, '08849': 16, '08770': 10, '08675': 6}
+  muni names per code (Atl): {'08001': <StringArray>
+['BARRANQUILLA']
+Length: 1, dtype: str, '08078': <StringArray>
+['BARANOA']
+Length: 1, dtype: str, '08137': <StringArray>
+['CAMPO DE LA CRUZ']
+Length: 1, dtype: str, '08141': <StringArray>
+['CANDELARIA']
+Length: 1, dtype: str, '08296': <StringArray>
+['GALAPA']
+Length: 1, dtype: str, '08372': <StringArray>
+['JUAN DE ACOSTA']
+Length: 1, dtype: str, '08421': <StringArray>
+['LURUACO']
+Length: 1, dtype: str, '08433': <StringArray>
+['MALAMBO']
+Length: 1, dtype: str, '08436': <StringArray>
+['MANATI']
+Length: 1, dtype: str, '08520': <StringArray>
+['PALMAR DE VARELA']
+Length: 1, dtype: str, '08549': <StringArray>
+['PIOJO']
+Length: 1, dtype: str, '08558': <StringArray>
+['POLONUEVO']
+Length: 1, dtype: str, '08560': <StringArray>
+['PONEDERA']
+Length: 1, dtype: str, '08573': <StringArray>
+['PUERTO COLOMBIA']
+Length: 1, dtype: str, '08606': <StringArray>
+['REPELON']
+Length: 1, dtype: str, '08634': <StringArray>
+['SABANAGRANDE']
+Length: 1, dtype: str, '08638': <StringArray>
+['SABANALARGA']
+Length: 1, dtype: str, '08675': <StringArray>
+['SANTA LUCIA']
+Length: 1, dtype: str, '08685': <StringArray>
+['SANTO TOMAS']
+Length: 1, dtype: str, '08758': <StringArray>
+['SOLEDAD']
+Length: 1, dtype: str, '08770': <StringArray>
+['SUAN']
+Length: 1, dtype: str, '08832': <StringArray>
+['TUBARA']
+Length: 1, dtype: str, '08849': <StringArray>
+['USIACURI']
+Length: 1, dtype: str}
+E cod_muni len {5: 133833} cod_depto len {2: 133833}
+  muni not starting with depto: 0
+  Atlantico codes: {'08001': 5183, '08758': 1720, '08433': 407, '08638': 140, '08573': 119, '08296': 93, '08078': 77, '08634': 60, '08685': 30, '08372': 26, '08520': 26, '08558': 26, '08436': 20, '08560': 18, '08421': 18, '08606': 15, '08832': 15, '08137': 14, '08849': 12, '08549': 12, '08770': 8, '08675': 8, '08141': 7, '08000': 1}
+  muni names per code (Atl): {'08000': <StringArray>
+['SIN ESTABLECER']
+Length: 1, dtype: str, '08001': <StringArray>
+['BARRANQUILLA']
+Length: 1, dtype: str, '08078': <StringArray>
+['BARANOA']
+Length: 1, dtype: str, '08137': <StringArray>
+['CAMPO DE LA CRUZ']
+Length: 1, dtype: str, '08141': <StringArray>
+['CANDELARIA']
+Length: 1, dtype: str, '08296': <StringArray>
+['GALAPA']
+Length: 1, dtype: str, '08372': <StringArray>
+['JUAN DE ACOSTA']
+Length: 1, dtype: str, '08421': <StringArray>
+['LURUACO']
+Length: 1, dtype: str, '08433': <StringArray>
+['MALAMBO']
+Length: 1, dtype: str, '08436': <StringArray>
+['MANATI']
+Length: 1, dtype: str, '08520': <StringArray>
+['PALMAR DE VARELA']
+Length: 1, dtype: str, '08549': <StringArray>
+['PIOJO']
+Length: 1, dtype: str, '08558': <StringArray>
+['POLONUEVO']
+Length: 1, dtype: str, '08560': <StringArray>
+['PONEDERA']
+Length: 1, dtype: str, '08573': <StringArray>
+['PUERTO COLOMBIA']
+Length: 1, dtype: str, '08606': <StringArray>
+['REPELON']
+Length: 1, dtype: str, '08634': <StringArray>
+['SABANAGRANDE']
+Length: 1, dtype: str, '08638': <StringArray>
+['SABANALARGA']
+Length: 1, dtype: str, '08675': <StringArray>
+['SANTA LUCIA']
+Length: 1, dtype: str, '08685': <StringArray>
+['SANTO TOMAS']
+Length: 1, dtype: str, '08758': <StringArray>
+['SOLEDAD']
+Length: 1, dtype: str, '08770': <StringArray>
+['SUAN']
+Length: 1, dtype: str, '08832': <StringArray>
+['TUBARA']
+Length: 1, dtype: str, '08849': <StringArray>
+['USIACURI']
+Length: 1, dtype: str}
+O cod_muni len {5: 326144} cod_depto len {2: 326144}
+  muni not starting with depto: 0
+  Atlantico codes: {'08001': 7963, '08758': 3116, '08433': 699, '08638': 304, '08296': 200, '08078': 180, '08573': 179, '08421': 118, '08634': 105, '08685': 64, '08520': 57, '08606': 55, '08560': 48, '08832': 47, '08372': 47, '08558': 31, '08436': 28, '08137': 28, '08141': 27, '08549': 19, '08849': 13, '08770': 9, '08675': 4}
+  muni names per code (Atl): {'08001': <StringArray>
+['BARRANQUILLA']
+Length: 1, dtype: str, '08078': <StringArray>
+['BARANOA']
+Length: 1, dtype: str, '08137': <StringArray>
+['CAMPO DE LA CRUZ']
+Length: 1, dtype: str, '08141': <StringArray>
+['CANDELARIA']
+Length: 1, dtype: str, '08296': <StringArray>
+['GALAPA']
+Length: 1, dtype: str, '08372': <StringArray>
+['JUAN DE ACOSTA']
+Length: 1, dtype: str, '08421': <StringArray>
+['LURUACO']
+Length: 1, dtype: str, '08433': <StringArray>
+['MALAMBO']
+Length: 1, dtype: str, '08436': <StringArray>
+['MANATI']
+Length: 1, dtype: str, '08520': <StringArray>
+['PALMAR DE VARELA']
+Length: 1, dtype: str, '08549': <StringArray>
+['PIOJO']
+Length: 1, dtype: str, '08558': <StringArray>
+['POLONUEVO']
+Length: 1, dtype: str, '08560': <StringArray>
+['PONEDERA']
+Length: 1, dtype: str, '08573': <StringArray>
+['PUERTO COLOMBIA']
+Length: 1, dtype: str, '08606': <StringArray>
+['REPELON']
+Length: 1, dtype: str, '08634': <StringArray>
+['SABANAGRANDE']
+Length: 1, dtype: str, '08638': <StringArray>
+['SABANALARGA']
+Length: 1, dtype: str, '08675': <StringArray>
+['SANTA LUCIA']
+Length: 1, dtype: str, '08685': <StringArray>
+['SANTO TOMAS']
+Length: 1, dtype: str, '08758': <StringArray>
+['SOLEDAD']
+Length: 1, dtype: str, '08770': <StringArray>
+['SUAN']
+Length: 1, dtype: str, '08832': <StringArray>
+['TUBARA']
+Length: 1, dtype: str, '08849': <StringArray>
+['USIACURI']
+Length: 1, dtype: str}
+H exact-duplicate rows: 58602 of 346287
+E exact-duplicate rows: 34021 of 133833
+O exact-duplicate rows: 83086 of 326144
+H dup rows by year: {'2003': 6042, '2004': 3977, '2005': 3282, '2006': 2841, '2007': 2449, '2008': 2327, '2009': 2920, '2010': 2899, '2011': 3411, '2012': 2967, '2013': 2620, '2014': 1788, '2015': 1700, '2016': 1707, '2017': 1500, '2018': 1563, '2019': 1606, '2020': 1621, '2021': 1900, '2022': 1794, '2023': 1824, '2024': 1964, '2025': 2159, '2026': 1741}
+H rows by year: {'2003': 22619, '2004': 18963, '2005': 16888, '2006': 15870, '2007': 15251, '2008': 14752, '2009': 15337, '2010': 14782, '2011': 15573, '2012': 15758, '2013': 14752, '2014': 12808, '2015': 12298, '2016': 12015, '2017': 11929, '2018': 12536, '2019': 12547, '2020': 12010, '2021': 13685, '2022': 13536, '2023': 13555, '2024': 13414, '2025': 13981, '2026': 11428}
+H cantidad sum by year: {'2003': 22619, '2004': 18963, '2005': 16888, '2006': 15870, '2007': 15251, '2008': 14752, '2009': 15337, '2010': 14871, '2011': 15663, '2012': 15833, '2013': 14820, '2014': 12841, '2015': 12334, '2016': 12045, '2017': 11957, '2018': 12573, '2019': 12547, '2020': 12010, '2021': 13685, '2022': 13536, '2023': 13555, '2024': 13497, '2025': 14038, '2026': 11537}
+E rows by year: {'2003': 2273, '2004': 2351, '2005': 1820, '2006': 1652, '2007': 1082, '2008': 830, '2009': 1373, '2010': 1352, '2011': 1805, '2012': 2316, '2013': 4805, '2014': 4888, '2015': 5480, '2016': 4902, '2017': 5532, '2018': 7048, '2019': 8362, '2020': 8188, '2021': 8342, '2022': 9791, '2023': 11078, '2024': 13802, '2025': 13417, '2026': 11344}
+=== H spoa_caracterizacion by year (2018+)
+y                                  2018   2019   2020   2021   2022   2023   2024   2025   2026
+spoa_caracterizacion                                                                           
+FEMINICIDIO                         172    179    189    219    191    190    196    168    111
+HOMICIDIO INTENCIONAL O CON DOLO  12364  12368  11821  13466  13345  13365  13218  13813  11317
+=== H _modalidad_presunta by year (2018+)
+y                                              2018  2019  2020  2021  2022  2023  2024  2025  2026
+_modalidad_presunta                                                                                
+                                                  0     0     0     0     0     0     0     0     0
+AGRESION                                          0     0     0     0     0     0     0     0     0
+AHOGAMIENTO                                      10     0     0     0     0     0     0     0     0
+AHORCAMIENTO                                     39     3     0     0     0     0     0     0     0
+AMOTINAMIENTO CARCEL                              0     0     0     0     0     0     0     0     0
+ATACADOS POR AUTODEFENSAS                         0     0     0     0     0     0     0     0     0
+ATACADOS POR GAO O GAO-R                         57   180   253   479   766   505   445   669  1986
+ATACADOS POR SUBVERSION                         148   191   115    10     0     0     0     0     0
+ATRACO                                          758   702   656   800   640   668   523   548   431
+DECAPITACION                                      6     2     0     0     0     0     0     0     0
+DEGOLLAMIENTO                                    55     3     0     0     0     0     0     0     0
+DESMEMBRAMIENTO                                  26    26    29    20    43    36    38    23    32
+EMPLEO DE SUSTANCIAS TOXICAS                      0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO ARMADA-CRIMEN ORGANIZADO           7     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO ARMADA-DELINCUENCIA                0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO ARMADA-DELINCUENCIA ORGANIZADA     3     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO AUTODEFENSAS-SUBVERSION            0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO BACRIM-DELINCUENCIA                0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO BARRA BRAVAS                       5     3     0     0     0     0     0     0     0
+ENFRENTAMIENTO CTI-DELINCUENCIA                   0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO DAS-AUTODEFENSAS                   0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO DAS-DELINCUENCIA                   0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO DAS-SUBVERSION                     0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO EJERCOL-AUTODEFENSAS               0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO EJERCOL-CRIMEN ORGANIZADO          1     1     0     0     0     0     0     0     0
+ENFRENTAMIENTO EJERCOL-DELINCUENCIA               2     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO EJERCOL-SUBVERSION                10     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO ELN-CRIMEN ORGANIZADO              0     9    14    26    18    21    49    51    24
+ENFRENTAMIENTO ENTRE AUTODEFENSAS                 0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO ENTRE CRIMEN ORGANIZADO           13    12    10    17    23     7    19    48   127
+ENFRENTAMIENTO ENTRE DELINCUENCIA COMUN          42    95    74    26    13     8    15    14    74
+ENFRENTAMIENTO ENTRE DELINCUENCIA ORGANIZADA      7     3     1     0     0     1     0     2   100
+ENFRENTAMIENTO ENTRE SUBVERSIVOS                 37     3     2     3    10     7    21   138    58
+ENFRENTAMIENTO FARC-CRIMEN ORGANIZADO             0     3    33    16    11    14    10    10     4
+ENFRENTAMIENTO POLICIA-AUTODEFENSAS               0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO POLICIA-CRIMEN ORGANIZADO          0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO POLICIA-DELINCUENCIA               7     1     1     0     0     0     0     0     0
+ENFRENTAMIENTO POLICIA-DELINCUENCIA ORG           0     0     0     0     0     0     0     0     0
+ENFRENTAMIENTO POLICIA-SUBVERSION                 0     0     0     0     0     0     0     0     0
+ENVENENAMIENTO                                    0     0     0     0     0     0     0     0     0
+ESTRANGULACION                                   51    10     0     0     0     0     0     0     0
+FORCEJEO                                         33    11     0     0     0     0     0     0     0
+FRANCOTIRADOR                                     3     0     0     0     0     0     0     0     0
+FRUSTRACION DELITO                                0     0     0     0     0     0     0     0     0
+INCINERACION                                      6     0     0     0     0     0     0     0     0
+INHALACION                                        0     0     0     0     0     0     0     0     0
+LANZADO DE VEHICULO                               2     0     0     0     0     0     0     0     0
+LANZAMIENTO AL VACIO                              1     1     0     0     0     0     0     0     0
+LINCHAMIENTO                                     25    39    30    47    43    47    29    19    28
+NO REPORTADA                                      0     0     0     0     0     0     0     0     0
+POR EL PADRE                                      0     0     0     0     0     0     0     0     0
+POR ESTABLECER                                  616   843   962   816   253   488   397   254   219
+PROTESTA SOCIAL                                   1     5    34    34     0     3     0     0     1
+QUEMADURAS                                        5     0     0     0     0     0     0     0     0
+RIÑA ENTRE COMPAÑEROS PERMANENTES               109   117    66    72   181    80   129   100    74
+RIÑA ENTRE ESPOSOS                               16     5     2     2     3     4     6     5     6
+RIÑA ENTRE HERMANOS                              15    26    17    12    15    20     9    13     9
+RIÑA ENTRE HIJO-PADRE                             9     7     6     7     6     7     4     9     4
+RIÑA HIJO-MADRE                                   0     1     0     1     3     3     1     1     1
+RIÑA O CONFLICTO ENTRE PANDILLAS                101    51    44    27    24    23    28    16    21
+RIÑAS                                          3299  2750  2330  2647  2591  2462  2419  2337  1898
+SACADO FUERZA DE LA RESIDENCIA                   83    20     0     0     0     0     0     0     0
+SECUESTRO                                         8    13     5     5     7     8    10     8     6
+SECUESTRO AL PASO (PESCA MILAGROSA)               0     0     0     0     0     0     0     0     0
+SICARIATO                                      6775  7067  6914  8161  8423  8736  8853  9264  5973
+SIGNOS DE VIOLENCIA FÍSICA (TORTURA)              3   113   142   131   169   150   150   207   183
+SOFOCACION                                       19     0     0     0     0     0     0     0     0
+TERRORISMO                                        1    21    35    29    36    28    41    56    31
+VIOLENCIA INTRAFAMILIAR                         121   189   225   275   232   216   205   173   132
+VIOLENCIA SEXUAL                                  1    21    10    22    26    13    13    16     6
+=== H arma_medio by year (2018+)
+y                                   2018  2019  2020   2021   2022   2023   2024   2025  2026
+arma_medio                                                                                   
+                                       0     0     0      0      0      0      0      0     0
+ACIDO                                  0     0     0      0      0      0      0      0     0
+ALIMENTOS VENCIDOS                     0     0     0      0      0      0      0      0     0
+ALMOHADA                               7     0     0      0      0      0      0      0     0
+ALUCINOGENOS                           0     0     0      0      0      0      0      0     0
+ARMA BLANCA / CORTOPUNZANTE         2766  2700  2304   2670   2470   2426   2235   2160  1861
+ARMA DE FUEGO                       9061  9142  9071  10288  10355  10433  10420  11044  8988
+ARTEFACTO EXPLOSIVO/CARGA DINAMITA    37    72    45     64     67     45     73    131    94
+ARTEFACTO INCENDIARIO                  5     0     0      0      0      0      0      0     0
+BOLSA PLASTICA                        23     0     0      0      0      0      0      0     0
+CARRO BOMBA                            0     0     0      0      0      0      0      0     0
+CASA BOMBA                             0     0     0      0      0      0      0      0     0
+CILINDRO BOMBA                         0     0     0      0      0      0      0      0     0
+CINTAS/CINTURON                       14     1     0      0      0      0      0      0     0
+COMBUSTIBLE                           10     1     0      0      0      0      0      0     0
+CONTUNDENTES                         541   618   590    663    644    651    686    627   457
+CORTANTES                              0     0     0      0      0      0      0      0     0
+CORTOPUNZANTES                         0     0     0      0      0      0      0      0     0
+CUERDA/SOGA/CADENA                    39     8     0      0      0      0      0      0     0
+DRON / EXPLOSIVO                       0     0     0      0      0      0      0     19    28
+ESCOPOLAMINA                           0     0     0      0      0      0      0      0     0
+GASES                                  0     0     0      0      0      0      0      0     0
+GRANADA DE MANO                        8     1     0      0      0      0      0      0     0
+GRANADA DE MORTERO                     0     0     0      0      0      0      0      0     0
+JERINGA                                0     0     0      0      0      0      0      0     0
+LICOR ADULTERADO                       0     0     0      0      0      0      0      0     0
+LIQUIDOS                               0     0     0      0      0      0      0      0     0
+MEDICAMENTOS                           0     0     0      0      0      0      0      0     0
+MINA ANTIPERSONA                       7     3     0      0      0      0      0      0     0
+MOTO BOMBA                             1     0     0      0      0      0      0      0    

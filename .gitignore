@@ -1,0 +1,11 @@
+.venv/
+data/raw/*
+!data/raw/SOURCES.md
+__pycache__/
+.env
+*.log
+.claude/
+.agents/
+.openresearch/
+.orx/
+orx_run.py

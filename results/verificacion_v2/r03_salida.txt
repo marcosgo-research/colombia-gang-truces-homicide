@@ -1,0 +1,15 @@
+       u      mes      y     f6     pk    size
+0  76109  2022-10 -1.202 -0.463  0.170  13.208
+1  27001  2023-01 -0.408 -0.193  0.351  13.083
+2    BAQ  2025-09 -0.202 -0.053  0.156  66.750
+estimacion conjunta -45.3
+{'nulo': 'todas las fechas 2017-2026, tamano parecido', 'tamanos': [1897, 1931, 675], 'media_nulo': np.float64(-3.4), 'p_baja': np.float64(0.0004), 'p_2c': np.float64(0.0005), 'p_baja_centrado': None}
+76109 vecinos 112 de 23 ciudades; media y -11.4 mediana -8.3
+27001 vecinos 191 de 26 ciudades; media y -4.9 mediana -1.7
+BAQ vecinos 427 de 11 ciudades; media y -4.8 mediana -4.7
+{'nulo': 'trayectoria previa parecida (f6, pk +-0.15) y tamano', 'tamanos': [112, 191, 427], 'media_nulo': np.float64(-7.1), 'p_baja': np.float64(0.0004), 'p_2c': np.float64(0.0004), 'p_baja_centrado': None}
+76109 coef (const, f6, pk) [ 0.     0.334 -0.191] prediccion -17.1 efecto ajustado -63.7
+27001 coef (const, f6, pk) [ 0.001  0.342 -0.194] prediccion -12.4 efecto ajustado -24.1
+BAQ coef (const, f6, pk) [-0.043  0.255  0.085] prediccion -4.2 efecto ajustado -14.7
+efecto conjunto ajustado por trayectoria -38.3
+{'nulo': 'solo inicios tras un pico (pk en el cuartil superior)', 'tamanos': [475, 483, 169], 'media_nulo': np.float64(-3.4), 'p_baja': np.float64(0.0035), 'p_2c': np.float64(0.0035), 'p_baja_centrado': None}

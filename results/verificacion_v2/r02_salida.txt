@@ -1,0 +1,67 @@
+
+== A. pre-tendencia / RTM ==
+{'analisis': 'principal (reproduccion)', 'n_don': 31, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0053), 'p_2c': np.float64(0.0069), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%'}
+{'analisis': 'tendencia lineal 24m extrapolada', 'n_don': 31, 'cambio': np.float64(-49.1), 'p_baja': np.float64(0.0151), 'p_2c': np.float64(0.0151), 'ciudades': '76109 -68%; 27001 -43%; BAQ -27%'}
+{'analisis': 'previo 6m', 'n_don': 31, 'cambio': np.float64(-34.3), 'p_baja': np.float64(0.0355), 'p_2c': np.float64(0.0466), 'ciudades': '76109 -57%; 27001 -23%; BAQ -15%'}
+{'analisis': 'previo 12m', 'n_don': 31, 'cambio': np.float64(-46.9), 'p_baja': np.float64(0.0026), 'p_2c': np.float64(0.0026), 'ciudades': '76109 -67%; 27001 -41%; BAQ -23%'}
+{'analisis': 'previo 36m', 'n_don': 31, 'cambio': np.float64(-43.0), 'p_baja': np.float64(0.0136), 'p_2c': np.float64(0.0219), 'ciudades': '76109 -67%; 27001 -35%; BAQ -13%'}
+{'analisis': 'previo 18m que termina 6m antes (hueco)', 'n_don': 31, 'cambio': np.float64(-48.2), 'p_baja': np.float64(0.0042), 'p_2c': np.float64(0.0079), 'ciudades': '76109 -73%; 27001 -37%; BAQ -19%'}
+{'analisis': 'Buenaventura desde sep-2022', 'n_don': 31, 'cambio': np.float64(-46.4), 'p_baja': np.float64(0.0028), 'p_2c': np.float64(0.0043), 'ciudades': '76109 -72%; 27001 -34%; BAQ -18%'}
+{'analisis': 'fecha falsa 6 meses antes', 'n_don': 31, 'cambio': np.float64(-13.4), 'p_baja': np.float64(0.2193), 'p_2c': np.float64(0.4865), 'ciudades': '76109 -22%; 27001 -13%; BAQ -4%'}
+{'analisis': 'fecha falsa 8 meses antes', 'n_don': 31, 'cambio': np.float64(-7.5), 'p_baja': np.float64(0.3487), 'p_2c': np.float64(0.69), 'ciudades': '76109 -9%; 27001 -5%; BAQ -9%'}
+{'analisis': 'fecha falsa 12 meses antes', 'n_don': 31, 'cambio': np.float64(35.2), 'p_baja': np.float64(0.9099), 'p_2c': np.float64(0.1583), 'ciudades': '76109 +21%; 27001 +45%; BAQ +41%'}
+{'analisis': 'fecha falsa 18 meses antes', 'n_don': 31, 'cambio': np.float64(16.7), 'p_baja': np.float64(0.8485), 'p_2c': np.float64(0.3385), 'ciudades': '76109 +48%; 27001 -1%; BAQ +9%'}
+{'analisis': 'fecha falsa 24 meses antes', 'n_don': 31, 'cambio': np.float64(8.3), 'p_baja': np.float64(0.6627), 'p_2c': np.float64(0.5341), 'ciudades': '76109 +16%; 27001 +5%; BAQ +4%'}
+
+cociente ciudad/pool x1000 por bloques de 6 meses (-24..-19, ..., -6..-1) y ventana (0..4)
+BUENAVENTURA [np.float64(29.1), np.float64(35.6), np.float64(34.4), np.float64(20.8), np.float64(8.9)]
+QUIBDO [np.float64(24.8), np.float64(27.1), np.float64(41.8), np.float64(25.4), np.float64(19.4)]
+BARRANQUILLA AM [np.float64(127.7), np.float64(137.6), np.float64(166.1), np.float64(136.6), np.float64(116.0)]
+
+== B. por ciudad (31 donantes, misma fecha) ==
+{'analisis': 'solo 76109', 'n_don': 31, 'cambio': np.float64(-69.9), 'p_baja': np.float64(0.0323), 'p_2c': np.float64(0.0323), 'ciudades': '76109 -70%'}
+{'analisis': 'solo 27001', 'n_don': 31, 'cambio': np.float64(-33.5), 'p_baja': np.float64(0.0968), 'p_2c': np.float64(0.1935), 'ciudades': '27001 -34%'}
+{'analisis': 'solo BAQ', 'n_don': 31, 'cambio': np.float64(-18.3), 'p_baja': np.float64(0.2258), 'p_2c': np.float64(0.3548), 'ciudades': 'BAQ -18%'}
+
+== C. umbral de donantes ==
+{'analisis': 'umbral 3/mes', 'n_don': 57, 'cambio': np.float64(-44.5), 'p_baja': np.float64(0.0105), 'p_2c': np.float64(0.0127), 'ciudades': '76109 -70%; 27001 -31%; BAQ -19%'}
+{'analisis': 'umbral 4/mes', 'n_don': 37, 'cambio': np.float64(-45.2), 'p_baja': np.float64(0.0058), 'p_2c': np.float64(0.0079), 'ciudades': '76109 -70%; 27001 -33%; BAQ -19%'}
+{'analisis': 'umbral 7/mes', 'n_don': 19, 'cambio': np.float64(-45.4), 'p_baja': np.float64(0.0002), 'p_2c': np.float64(0.0005), 'ciudades': '76109 -70%; 27001 -34%; BAQ -19%'}
+{'analisis': 'umbral 10/mes', 'n_don': 11, 'cambio': np.float64(-43.9), 'p_baja': np.float64(0.0), 'p_2c': np.float64(0.0), 'ciudades': '76109 -69%; 27001 -31%; BAQ -18%'}
+{'analisis': 'umbral 15/mes', 'n_don': 4, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0), 'p_2c': np.float64(0.0), 'ciudades': '76109 -69%; 27001 -35%; BAQ -19%'}
+{'analisis': '30 con mas homicidios 2015-2025', 'n_don': 30, 'cambio': np.float64(-45.1), 'p_baja': np.float64(0.0052), 'p_2c': np.float64(0.0071), 'ciudades': '76109 -70%; 27001 -33%; BAQ -19%'}
+{'analisis': '50 con mas homicidios 2015-2025', 'n_don': 50, 'cambio': np.float64(-44.4), 'p_baja': np.float64(0.0203), 'p_2c': np.float64(0.0222), 'ciudades': '76109 -69%; 27001 -32%; BAQ -18%'}
+
+== D. contaminacion de donantes ==
+excluidos: ['CAUCASIA', 'JAMUNDI', 'SAN ANDRES DE TUMACO', 'BARRANCABERMEJA', 'ZONA BANANERA', 'SANTANDER DE QUILICHAO', 'TIBU']
+{'analisis': 'sin donantes con GAO en cese al fuego 2023', 'n_don': 24, 'cambio': np.float64(-45.2), 'p_baja': np.float64(0.0), 'p_2c': np.float64(0.0001), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%'}
+{'analisis': 'sin Valle, Cauca y Narino', 'n_don': 20, 'cambio': np.float64(-45.6), 'p_baja': np.float64(0.0067), 'p_2c': np.float64(0.0101), 'ciudades': '76109 -71%; 27001 -37%; BAQ -13%'}
+{'analisis': 'sin BOGOTA D.C.', 'n_don': 30, 'cambio': np.float64(-45.8), 'p_baja': np.float64(0.0059), 'p_2c': np.float64(0.0074), 'ciudades': '76109 -70%; 27001 -33%; BAQ -20%'}
+{'analisis': 'sin CALI', 'n_don': 30, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0059), 'p_2c': np.float64(0.0076), 'ciudades': '76109 -71%; 27001 -34%; BAQ -15%'}
+pool donantes ene-may 2023 vs 24m previos: -2.4 %
+donantes con GAO ene-may 2023 vs 24m previos: -7.0 %
+
+== E. heterogeneidad de ruido ==
+{'analisis': 'z de Poisson (log RoR / EE), media', 'n_don': 31, 'cambio': np.float64(-97.2), 'p_baja': np.float64(0.0001), 'p_2c': np.float64(0.0039), 'ciudades': '76109 -99%; 27001 -92%; BAQ -95%'}
+BUENAVENTURA obs ventana 20 media previa/mes 13.2
+QUIBDO obs ventana 42 media previa/mes 13.1
+BARRANQUILLA AM obs ventana 291 media previa/mes 66.8
+{'76109': ['SANTANDER DE QUILICHAO', 'VALLEDUPAR', 'SOACHA', 'NEIVA', 'SANTA MARTA', 'VILLAVICENCIO', 'SAN ANDRES DE TUMACO', 'CUCUTA', 'ARMENIA', 'PEREIRA', 'BUCARAMANGA', 'BARRANCABERMEJA', 'CARTAGO', 'JAMUNDI', 'PALMIRA', 'TULUA'], '27001': ['SANTANDER DE QUILICHAO', 'VALLEDUPAR', 'SOACHA', 'NEIVA', 'SANTA MARTA', 'VILLAVICENCIO', 'SAN ANDRES DE TUMACO', 'CUCUTA', 'ARMENIA', 'PEREIRA', 'BUCARAMANGA', 'BARRANCABERMEJA', 'CARTAGO', 'JAMUNDI', 'PALMIRA', 'TULUA'], 'BAQ': ['BOGOTA D.C.', 'CARTAGENA DE INDIAS', 'SOACHA', 'SANTA MARTA', 'CUCUTA', 'CALI']}
+{'analisis': 'estratificada por tamano', 'n_don': None, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0007), 'p_2c': np.float64(0.0039), 'ciudades': '1536 asignaciones'}
+BUENAVENTURA -69.9% rango 1 de 17 placebos min/max -39 192
+QUIBDO -33.5% rango 2 de 17 placebos min/max -62 151
+BARRANQUILLA AM -18.3% rango 2 de 7 placebos min/max -31 22
+
+== F. inicios posteriores ==
+{'analisis': 'tres inicios posteriores/otros (previo 24m)', 'n_don': 31, 'cambio': np.float64(-4.1), 'p_baja': np.float64(0.4033), 'p_2c': np.float64(0.8104), 'ciudades': '76109 +11%; 27001 -11%; ABURRA -11%'}
+{'analisis': 'seis inicios (previo 24m)', 'n_don': 31, 'cambio': np.float64(-27.6), 'p_baja': np.float64(0.0223), 'p_2c': np.float64(0.0329), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%; 76109 +11%; 27001 -11%; ABURRA -11%'}
+{'analisis': 'cinco inicios con disputa (previo 24m)', 'n_don': 31, 'cambio': np.float64(-30.5), 'p_baja': np.float64(0.0238), 'p_2c': np.float64(0.0316), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%; 76109 +11%; 27001 -11%'}
+
+== G. ventanas ==
+{'analisis': 'ventana 1m', 'n_don': 31, 'cambio': np.float64(-55.2), 'p_baja': np.float64(0.0065), 'p_2c': np.float64(0.0067), 'ciudades': '76109 -68%; 27001 -57%; BAQ -34%'}
+{'analisis': 'ventana 2m', 'n_don': 31, 'cambio': np.float64(-58.9), 'p_baja': np.float64(0.0011), 'p_2c': np.float64(0.0011), 'ciudades': '76109 -76%; 27001 -52%; BAQ -39%'}
+{'analisis': 'ventana 3m', 'n_don': 31, 'cambio': np.float64(-49.2), 'p_baja': np.float64(0.004), 'p_2c': np.float64(0.0042), 'ciudades': '76109 -74%; 27001 -20%; BAQ -38%'}
+{'analisis': 'ventana 5m', 'n_don': 31, 'cambio': np.float64(-45.3), 'p_baja': np.float64(0.0053), 'p_2c': np.float64(0.0069), 'ciudades': '76109 -70%; 27001 -34%; BAQ -18%'}
+{'analisis': 'ventana 9m', 'n_don': 31, 'cambio': np.float64(-24.2), 'p_baja': np.float64(0.0591), 'p_2c': np.float64(0.133), 'ciudades': '76109 -42%; 27001 -30%; BAQ +6%'}
+{'analisis': 'ventana 12m', 'n_don': 31, 'cambio': np.float64(-20.8), 'p_baja': np.float64(0.083), 'p_2c': np.float64(0.1755), 'ciudades': '76109 -39%; 27001 -35%; BAQ +24%'}
+{'analisis': '12m dentro de tregua (BAQ 5m)', 'n_don': 31, 'cambio': np.float64(-31.1), 'p_baja': np.float64(0.0127), 'p_2c': np.float64(0.0331), 'ciudades': '76109 -39%; 27001 -35%; BAQ -18%'}

@@ -1,0 +1,11 @@
+donantes: 31
+CAUCASIA (ANTIOQ) 5.4; BOGOTA D.C. (BOGOTA) 92.4; CARTAGENA DE INDIAS (BOLIVA) 26.4; POPAYAN (CAUCA) 5.9; SANTANDER DE QUILICHAO (CAUCA) 10.1; VALLEDUPAR (CESAR) 8.8; MONTERIA (CORDOB) 5.8; SOACHA (CUNDIN) 13.8; NEIVA (HUILA) 7.2; RIOHACHA (LA GUA) 6.0; SANTA MARTA (MAGDAL) 14.6; CIENAGA (MAGDAL) 6.3; ZONA BANANERA (MAGDAL) 5.2; VILLAVICENCIO (META) 9.6; SAN ANDRES DE TUMACO (NARIÑO) 10.5; CUCUTA (NORTE ) 23.3; TIBU (NORTE ) 5.7; ARMENIA (QUINDI) 7.1; PEREIRA (RISARA) 11.2; BUCARAMANGA (SANTAN) 10.3; BARRANCABERMEJA (SANTAN) 8.3; SINCELEJO (SUCRE) 6.4; IBAGUE (TOLIMA) 6.4; CALI (VALLE ) 87.2; GUADALAJARA DE BUGA (VALLE ) 6.3; CANDELARIA (VALLE ) 5.0; CARTAGO (VALLE ) 7.1; JAMUNDI (VALLE ) 9.5; PALMIRA (VALLE ) 11.8; TULUA (VALLE ) 9.6; YUMBO (VALLE ) 5.5
+                  analisis  cambio  p_baja    p_2c  p_alta  n_asig                                                               ciudades
+0         INICIO homicidio   -45.3  0.0053  0.0069  0.9947   26970     76109 -69.9% (obs 20); 27001 -33.5% (obs 42); BAQ -18.3% (obs 291)
+1          FINAL homicidio    35.6  0.9218  0.1387  0.0782   26970     76109 +70.2% (obs 64); 27001 -21.7% (obs 35); BAQ +86.9% (obs 491)
+2  inicio sin Buenaventura   -26.3  0.1108  0.2000  0.8892     930                            27001 -33.5% (obs 42); BAQ -18.3% (obs 291)
+3        inicio sin Quibdo   -50.4  0.0129  0.0140  0.9871     930                            76109 -69.9% (obs 20); BAQ -18.3% (obs 291)
+4           inicio sin BAQ   -55.3  0.0054  0.0075  0.9946     930                           76109 -69.9% (obs 20); 27001 -33.5% (obs 42)
+5       inicio ventana 12m   -20.8  0.0830  0.1755  0.9170   26970  76109 -38.6% (obs 101); 27001 -34.8% (obs 104); BAQ +24.1% (obs 1002)
+6         inicio extorsion   -17.2  0.1040  0.3681  0.8960    4896    76109 -28.1% (obs 73); 27001 +14.7% (obs 105); BAQ -31.2% (obs 446)
+7          final extorsion     9.2  0.6644  0.6844  0.3356    4896     76109 +20.0% (obs 45); 27001 -18.8% (obs 80); BAQ +33.5% (obs 567)

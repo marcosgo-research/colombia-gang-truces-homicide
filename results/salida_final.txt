@@ -1,0 +1,29 @@
+esperados [ 66.5  63.2 356.3] suma 486.0 proporcion [0.14 0.13 0.73]
+                              analisis  cambio  ic90_inf  ic90_sup  p_baja    p_2c  n_placebos           obs                                         por_ciudad
+0        Principal: 5 meses, previo 24   -45.3     -61.1     -20.9  0.0053  0.0069       26970     20/42/291                76109 -69.9; 27001 -33.5; BAQ -18.3
+1   Ponderado por homicidios esperados   -30.6     -47.0      -1.9  0.0445  0.0529       26970     20/42/291                76109 -69.9; 27001 -33.5; BAQ -18.3
+2          Barranquilla desde la firma   -44.5     -60.4     -19.0  0.0072  0.0091       26970     20/42/247                76109 -69.9; 27001 -33.5; BAQ -14.4
+3                    Solo Buenaventura   -69.9     -81.4     -44.8  0.0625  0.0625          31            20                                        76109 -69.9
+4                          Solo Quibdó   -33.5     -72.7      41.2  0.1250  0.2188          31            42                                        27001 -33.5
+5                    Solo Barranquilla   -18.3     -41.0      21.1  0.2500  0.3750          31           291                                          BAQ -18.3
+6                     Sin Buenaventura   -26.3     -53.4      12.9  0.1117  0.2009         930        42/291                             27001 -33.5; BAQ -18.3
+7                           Sin Quibdó   -50.4     -64.7     -23.8  0.0140  0.0150         930        20/291                             76109 -69.9; BAQ -18.3
+8                     Sin Barranquilla   -55.3     -72.5     -25.6  0.0064  0.0086         930         20/42                           76109 -69.9; 27001 -33.5
+9                   Ventana de 2 meses   -58.9     -71.7     -36.4  0.0011  0.0011       26970       6/11/84                76109 -76.1; 27001 -52.5; BAQ -38.9
+10                  Ventana de 3 meses   -49.2     -63.3     -23.0  0.0040  0.0043       26970     11/29/134                76109 -73.6; 27001 -20.5; BAQ -37.6
+11                  Ventana de 7 meses   -34.9     -53.0      -6.5  0.0314  0.0478       26970     35/70/459                 76109 -62.3; 27001 -23.6; BAQ -4.2
+12                  Ventana de 9 meses   -24.2     -44.7       1.5  0.0591  0.1330       26970     71/83/652                 76109 -41.6; 27001 -30.0; BAQ +6.5
+13                 Ventana de 12 meses   -20.8     -41.1       4.3  0.0831  0.1755       26970  101/104/1002                76109 -38.6; 27001 -34.8; BAQ +24.1
+14                   Previo de 6 meses   -34.3     -51.0      -3.6  0.0355  0.0466       26970     20/42/291                76109 -56.7; 27001 -23.1; BAQ -15.0
+15                  Previo de 12 meses   -46.9     -59.5     -25.4  0.0026  0.0026       26970     20/42/291                76109 -67.0; 27001 -40.9; BAQ -23.2
+16                  Previo de 36 meses   -43.0     -61.3     -14.2  0.0136  0.0219       26970     20/42/291                76109 -67.1; 27001 -35.0; BAQ -13.3
+17             Todo el tiempo en vigor   -43.3     -58.0     -20.9  0.0061  0.0074       26970    23/205/291                76109 -71.1; 27001 -23.0; BAQ -18.3
+18        Barranquilla desde ago. 2023   -40.8     -58.5     -15.4  0.0102  0.0174       26970     20/42/293                 76109 -69.9; 27001 -33.5; BAQ +3.6
+19        Barranquilla desde dic. 2023   -39.4     -57.6     -12.6  0.0155  0.0258       26970     20/42/296                76109 -69.9; 27001 -33.5; BAQ +11.3
+20          Fecha falsa, 6 meses antes   -13.4     -41.0      18.8  0.2193  0.4865       26970     53/58/319                 76109 -22.1; 27001 -12.9; BAQ -4.2
+21          Treguas renovadas y Aburrá    -4.1     -33.5      32.1  0.4033  0.8104       26970     60/48/219             76109 +11.0; 27001 -10.7; ABURRA -11.0
+22                   Final, tres casos    35.6      -5.6      87.9  0.9218  0.1387       26970     64/35/491                76109 +70.2; 27001 -21.7; BAQ +86.9
+23               Final, con abril 2023    64.1      16.5     113.3  0.9853  0.0158       26970  64/35/491/55  76109 +70.2; 27001 -21.7; BAQ +86.9; 76109 +190.8
+24                  Extorsión: 5 meses   -17.6     -49.9      13.5  0.1310  0.4434       26970    73/105/446                76109 -29.1; 27001 +13.4; BAQ -30.3
+25                    Extorsión: final     7.4     -27.5      52.1  0.6015  0.7519       26970     45/80/567                76109 +18.3; 27001 -18.9; BAQ +28.9
+31 comparacion: Caucasia, Bogota D.C., Cartagena De Indias, Popayan, Santander De Quilichao, Valledupar, Monteria, Soacha, Neiva, Riohacha, Santa Marta, Cienaga, Zona Bananera, Villavicencio, San Andres De Tumaco, Cucuta, Tibu, Armenia, Pereira, Bucaramanga, Barrancabermeja, Sincelejo, Ibague, Cali, Guadalajara De Buga, Candelaria, Cartago, Jamundi, Palmira, Tulua, Yumbo

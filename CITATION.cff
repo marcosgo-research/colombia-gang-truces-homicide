@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Si usa este trabajo, cítelo así."
+title: "Treguas entre bandas y homicidios en tres ciudades de Colombia: Buenaventura, Quibdó y Barranquilla"
+type: software
+authors:
+  - family-names: "Gómez Osorio"
+    given-names: "Marcos Elías"
+    affiliation: "Investigador independiente"
+    orcid: "https://orcid.org/0009-0004-7032-290X"
+version: v1.0
+date-released: 2026-12-15
+license: MIT
+doi: 10.5281/zenodo.25248325
+repository-code: https://github.com/marcosgo-research/colombia-gang-truces-homicide
+keywords:
+  - "treguas"
+  - "bandas"
+  - "homicidio"
+  - "extorsión"
+  - "paz urbana"
+  - "Barranquilla"
+  - "Buenaventura"
+  - "Quibdó"
+  - "Colombia"
+  - "gang truces"
+  - "homicide"
+  - "randomization inference"

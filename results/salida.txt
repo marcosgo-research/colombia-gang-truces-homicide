@@ -1,0 +1,54 @@
+                    resultado            spec previo              ventana  obs  esperado  cambio  p_esp_baja  p_esp_2c  p_tie_baja  p_tie_2c  n_tie  cambio_sc  p_sc_baja  p_sc_2c
+0                   homicidio       principal  largo  anuncio sep25-ene26  291     325.1   -10.5       0.387     0.774       0.025     0.420     80       -9.8      0.387    0.774
+1                   homicidio       principal  largo    firma oct25-ene26  247     262.6    -5.9       0.452     0.839       0.146     0.683     81       -4.8      0.355    0.839
+2                   homicidio       principal  largo    despues feb-ago26  711     408.8    73.9       1.000     0.097       1.000     0.013     78       75.3      0.935    0.161
+3                   homicidio       principal  largo    despues sep-oct26  116      95.4    21.6       0.774     0.581       0.821     0.214     83       19.7      0.516    0.806
+4                   homicidio    previo corto  corto  anuncio sep25-ene26  291     377.1   -22.8       0.161     0.419       0.009     0.044    112       -7.4      0.387    0.935
+5                   homicidio    previo corto  corto    firma oct25-ene26  247     304.6   -18.9       0.226     0.484       0.026     0.079    113        7.3      0.452    0.968
+6                   homicidio    previo corto  corto    despues feb-ago26  711     474.2    49.9       0.935     0.226       1.000     0.009    110       80.4      0.935    0.161
+7                   homicidio    previo corto  corto    despues sep-oct26  116     110.7     4.8       0.548     0.935       0.595     0.716    115       -5.7      0.355    0.871
+8                   homicidio  sin paz urbana  largo  anuncio sep25-ene26  291     334.3   -13.0       0.323     0.613       0.012     0.296     80      -16.5      0.290    0.613
+9                   homicidio  sin paz urbana  largo    firma oct25-ene26  247     269.5    -8.4       0.387     0.742       0.085     0.512     81      -11.0      0.290    0.613
+10                  homicidio  sin paz urbana  largo    despues feb-ago26  711     420.0    69.3       0.968     0.161       1.000     0.013     78       75.0      0.968    0.129
+11                  homicidio  sin paz urbana  largo    despues sep-oct26  116     103.5    12.1       0.710     0.742       0.619     0.512     83       24.1      0.677    0.581
+12                  sicariato       principal  largo  anuncio sep25-ene26  249     270.5    -7.9       0.452     0.774       0.086     0.741     80       -9.5      0.516    0.742
+13                  sicariato       principal  largo    firma oct25-ene26  210     216.1    -2.8       0.548     0.935       0.171     0.878     81       -2.4      0.548    0.968
+14                  sicariato       principal  largo    despues feb-ago26  634     300.4   111.1       0.968     0.194       1.000     0.013     78      112.6      0.968    0.258
+15                  sicariato       principal  largo    despues sep-oct26  100      76.5    30.7       0.774     0.613       0.786     0.238     83       23.3      0.677    0.710
+16               no sicariato       principal  largo  anuncio sep25-ene26   42      60.3   -30.3       0.258     0.419       0.074     0.074     80      -33.0      0.290    0.452
+17               no sicariato       principal  largo    firma oct25-ene26   37      49.7   -25.6       0.290     0.452       0.146     0.146     81      -29.4      0.323    0.581
+18               no sicariato       principal  largo    despues feb-ago26   77      93.7   -17.8       0.355     0.677       0.291     0.291     78      -43.9      0.355    0.484
+19               no sicariato       principal  largo    despues sep-oct26   16      19.0   -15.7       0.387     0.613       0.393     0.524     83      -25.8      0.419    0.645
+20                  extorsion       principal  largo  anuncio sep25-ene26  446     576.8   -22.7       0.194     0.355       0.074     0.494     80      -32.5      0.097    0.129
+21                  extorsion       principal  largo    firma oct25-ene26  350     458.5   -23.7       0.161     0.387       0.085     0.512     81      -35.4      0.129    0.161
+22                  extorsion       principal  largo    despues feb-ago26  802     803.2    -0.1       0.516     1.000       0.215     1.000     78        2.4      0.645    0.968
+23                  extorsion       principal  largo    despues sep-oct26  204     161.2    26.5       0.548     0.774       0.536     0.631     83        0.5      0.516    1.000
+24                  extorsion    previo corto  corto  anuncio sep25-ene26  446     587.8   -24.1       0.161     0.387       0.133     0.407    112      -36.8      0.097    0.129
+25                  extorsion    previo corto  corto    firma oct25-ene26  350     467.3   -25.1       0.194     0.452       0.123     0.386    113      -37.7      0.065    0.097
+26                  extorsion    previo corto  corto    despues feb-ago26  802     818.6    -2.0       0.548     0.968       0.468     0.991    110        1.8      0.484    0.968
+27                  extorsion    previo corto  corto    despues sep-oct26  204     164.3    24.2       0.613     0.774       0.672     0.560    115       25.6      0.774    0.710
+28  homicidio resto Atlantico  desplazamiento  largo  anuncio sep25-ene26   70      32.9   112.4       1.000     0.065       1.000     0.012     80       73.7      1.000    0.129
+29  homicidio resto Atlantico  desplazamiento  largo    firma oct25-ene26   55      26.6   106.7       1.000     0.097       0.976     0.049     81       65.0      0.903    0.258
+30  homicidio resto Atlantico  desplazamiento  largo    despues feb-ago26  107      41.4   158.2       1.000     0.032       1.000     0.013     78      124.4      1.000    0.032
+31  homicidio resto Atlantico  desplazamiento  largo    despues sep-oct26   17       9.7    75.8       0.968     0.226       0.857     0.238     83       59.0      0.806    0.452
+donantes ['BOGOTA D.C.', 'CALI', 'CARTAGENA DE INDIAS', 'MEDELLIN', 'CUCUTA', 'SANTA MARTA', 'SOACHA', 'PEREIRA', 'SANTANDER DE QUILICHAO', 'PALMIRA', 'QUIBDO', 'BARRANCABERMEJA', 'BUCARAMANGA', 'VALLEDUPAR', 'BUENAVENTURA', 'VILLAVICENCIO', 'JAMUNDI', 'CARTAGO', 'TULUA', 'SAN ANDRES DE TUMACO', 'SINCELEJO', 'NEIVA', 'CIENAGA', 'GUADALAJARA DE BUGA', 'RIOHACHA', 'ARMENIA', 'ZONA BANANERA', 'IBAGUE', 'MONTERIA', 'POPAYAN']
+pesos SC {'BOGOTA D.C.': np.float64(0.44), 'SOACHA': np.float64(0.13), 'PEREIRA': np.float64(0.12), 'QUIBDO': np.float64(0.1), 'BARRANCABERMEJA': np.float64(0.07), 'GUADALAJARA DE BUGA': np.float64(0.03), 'RIOHACHA': np.float64(0.06), 'ZONA BANANERA': np.float64(0.05)}
+12m previos 879 en 365 dias; 2.41 por dia
+anuncio a firma 55 en 34 dias; 1.62 por dia
+tregua firmada 208 en 111 dias; 1.87 por dia
+21ene-31ago26 748 en 223 dias; 3.35 por dia
+sep-oct26 116 en 61 dias; 1.9 por dia
+         pais_jul25  pais_hoy  bq_jul25  bq_hoy  rev_pais_pct
+2024-07      1086.0      1086      65.0    65.0           0.0
+2024-08      1227.0      1227      79.0    79.0           0.0
+2024-09      1145.0      1145      84.0    84.0           0.0
+2024-10      1136.0      1136      91.0    91.0           0.0
+2024-11      1216.0      1216      87.0    87.0           0.0
+2024-12      1245.0      1245      92.0    92.0           0.0
+2025-01      1186.0      1216      78.0    78.0           2.5
+2025-02       930.0       947      46.0    47.0           1.8
+2025-03      1160.0      1182      56.0    57.0           1.9
+2025-04      1038.0      1081      60.0    60.0           4.1
+2025-05      1181.0      1211      64.0    64.0           2.5
+2025-06      1147.0      1195      73.0    73.0           4.2
+copia nov-2026: 347022 | descarga actual: 347022
