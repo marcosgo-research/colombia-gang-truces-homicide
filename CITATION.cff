@@ -7,10 +7,10 @@ authors:
     given-names: "Marcos Elías"
     affiliation: "Investigador independiente"
     orcid: "https://orcid.org/0009-0004-7032-290X"
-version: v1.0
-date-released: 2026-12-15
+version: v1.1
+date-released: 2026-12-27
 license: MIT
-doi: 10.5281/zenodo.25248325
+doi: 10.5281/zenodo.25678368
 repository-code: https://github.com/marcosgo-research/colombia-gang-truces-homicide
 keywords:
   - "treguas"

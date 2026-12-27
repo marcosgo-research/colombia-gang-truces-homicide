@@ -19,7 +19,7 @@ Buenaventura, Quibdó y Barranquilla}
 \small Investigador independiente, Barranquilla, Colombia\\
 \small Ingeniería de Sistemas\\
 \small ORCID: \url{https://orcid.org/0009-0004-7032-290X}}
-\date{Diciembre de 2026}
+\date{Diciembre de 2026 (versión 1.1)}
 
 \begin{document}
 \maketitle
@@ -32,7 +32,10 @@ cerca de 17\,\% de la reducción de septiembre. Este estudio compara tres tregua
 de Defensa. En los primeros cinco meses, los homicidios quedaron 45\,\% por debajo de lo esperado en el promedio simple de las
 tres ciudades (intervalo de 90\,\%: $-61$ a $-21$; $p=0{,}005$, una cola, por aleatorización exacta). Ponderada por el tamaño de cada ciudad,
 la caída es de 31\,\% ($p=0{,}044$; $0{,}053$ con dos colas). Buenaventura sostiene el resultado: sin ella la caída estimada es de 26\,\% y no se
-distingue de la variación habitual ($p=0{,}11$). La de Barranquilla, 18\,\%, tampoco se distingue. La diferencia se reduce a
+distingue de la variación habitual ($p=0{,}11$). La de Barranquilla, 18\,\%, tampoco se distingue. En los demás municipios del
+Atlántico hubo 70 homicidios durante esa tregua, frente a unos 38 esperados ($p=0{,}06$, dos colas); el aumento venía de antes y no se puede establecer
+si parte de la violencia se desplazó. En el promedio de las tres ciudades, la diferencia
+se reduce a
 21\,\% al ampliar la ventana a doce meses, y las treguas renovadas, junto con la del valle de Aburrá, dan una diferencia
 cercana a cero con un intervalo amplio ($-34$ a $+32$). Los datos son compatibles con una reducción inicial en el conjunto de casos,
 concentrada en uno de ellos; no prueban que cada tregua funcionara.
@@ -45,7 +48,9 @@ concentrada en uno de ellos; no prueban que cada tregua funcionara.
 first five months, homicides were 45\,\% below expectation in the simple average of the three cities (90\,\% interval: $-61$ to
 $-21$; one-sided exact randomization $p=0.005$). Weighted by each city's expected homicides, the drop is 31\,\% ($p=0.044$; $0.053$ two-sided).
 Buenaventura drives the result: without it the estimated drop is 26\,\% and is not distinguishable from usual variation
-($p=0.11$). Barranquilla's drop, 18\,\%, is not distinguishable either. The difference narrows to 21\,\% over twelve months,
+($p=0.11$). Barranquilla's drop, 18\,\%, is not distinguishable either. The rest of its department, Atlántico, had 70 homicides
+during that truce against about 38 expected ($p=0.06$, two-sided); the rise began earlier, and whether some of the violence moved there cannot be
+established. Across the three cities, the difference narrows to 21\,\% over twelve months,
 and renewed truces, pooled with the Aburrá Valley, show a difference near zero with a wide interval ($-34$ to $+32$). The data are consistent with an initial reduction across the cases as a group, concentrated in one of them; they do not show that each truce worked.
 \end{abstract}
 \end{otherlanguage}
@@ -256,6 +261,27 @@ distingue de cero. En las
 renovadas el periodo de referencia incluye meses de la tregua anterior, lo que dificulta ver una caída. Aun así, el
 resultado principal no debe extenderse a cualquier tregua.
 
+La violencia también puede desplazarse a los municipios vecinos. El plan preveía comprobarlo en el resto del Atlántico y el primer
+análisis lo hizo (70 homicidios frente a 33 esperados, con 30 municipios de comparación y 44 meses previos), pero la versión 1.0 de
+este artículo no informó del resultado. Con el método principal, en los 18 municipios del departamento que están fuera del área
+metropolitana hubo 70 homicidios durante los cinco meses de tregua, frente a 38 esperados. Son 82\,\% más, y ninguno de los 31
+municipios de comparación muestra un aumento igual o mayor ($p=0{,}031$ con una cola; $0{,}063$ con dos). El resultado depende del
+periodo de referencia: con 6 o 12 meses previos el aumento es de 45\,\% y 62\,\% ($p=0{,}219$ y $0{,}125$, dos colas), y con 36, de
+97\,\% ($p=0{,}031$). Los 32 homicidios adicionales equivalen a cerca de la mitad de los 65 que faltan en el área metropolitana, de
+modo que en todo el departamento la caída se queda en 9\,\%.
+
+Ese aumento, sin embargo, había empezado antes de la tregua: entre enero y agosto la zona pasó de 31 homicidios en 2023 a 54 en 2024
+y 76 en 2025. Si se proyecta su propia tendencia (modelo de Poisson con tendencia log-lineal y sobredispersión, ajustado a los meses
+anteriores a septiembre de 2025), se esperaban entre 43 y 58 durante la tregua, según el año desde el que se calcule. Los 70
+observados superan lo habitual con la tendencia desde 2020, 2021 o 2022 ($p<0{,}05$ en los tres casos, una cola), pero no con la que
+empieza en 2023 o 2024 ($p$ de 0,20 y 0,21). Esta proyección y la comparación con el resto del Chocó son exploratorias, porque se
+añadieron después de ver los totales. Los homicidios siguieron altos al terminar la tregua (107 entre febrero y agosto de 2026, unos 15
+al mes frente a 14 durante la tregua), algo más propio de un aumento general que de un desplazamiento ligado a ella. Hay además otra
+lectura: si el cese abarcaba todo el departamento, como sugiere el titular de \citet{opinion2025}, el aumento indicaría que no se
+cumplió fuera del área metropolitana. Los datos, por tanto, no demuestran que la violencia se desplazara y tampoco permiten
+descartarlo. En el resto del Chocó, en los cinco primeros meses de la tregua de Quibdó, no aparece un aumento (38 homicidios frente a
+54 esperados). Los vecinos de Buenaventura no se evaluaron. Las cifras están en los archivos \texttt{results/resto\_atlantico*.csv}.
+
 Quedan cinco límites que estos datos no resuelven. Los operativos policiales coincidieron con las treguas y no se pueden separar
 de ellas; en Barranquilla, la Policía atribuyó a su trabajo la mayor parte de la reducción de septiembre
 \citep{emisora2025}. Según la clasificación de la segunda verificación, doce de los 31 municipios de
@@ -282,7 +308,8 @@ de las bandas, es una candidata, pero contrastarla exige datos sobre las organiz
 
 \section*{Datos y código}
 El código, los paneles mensuales, los resultados, las versiones del plan y las verificaciones están en
-\url{https://github.com/marcosgo-research/colombia-gang-truces-homicide} (versión 1.0: \url{https://doi.org/10.5281/zenodo.25248325}). Los datos originales son públicos (CC BY-SA 4.0).
+\url{https://github.com/marcosgo-research/colombia-gang-truces-homicide} (versión 1.1: \url{https://doi.org/10.5281/zenodo.25678368}). La versión 1.1 añade la comprobación en el resto del Atlántico
+(sección~\ref{sec:debilita} y resumen); las demás cifras no cambian. Los datos originales son públicos (CC BY-SA 4.0).
 
 \section*{Agradecimientos y uso de inteligencia artificial}
 Los análisis se ejecutaron y registraron con OpenResearch \citep{openresearch}. El código, las verificaciones y la

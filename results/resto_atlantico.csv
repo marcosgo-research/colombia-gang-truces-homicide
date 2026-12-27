@@ -1,0 +1,9 @@
+analisis,inicio,meses_previos,observados,esperados,cambio_pct,placebos_con_aumento_igual_o_mayor,placebos,p_aumento,p_2c
+"Resto del Atlántico, previo de 24 meses",2025-09,24,70,38.4,82.5,0,31,0.0312,0.0625
+"Resto del Atlántico, previo de 6 meses",2025-09,6,70,48.2,45.3,3,31,0.125,0.2188
+"Resto del Atlántico, previo de 12 meses",2025-09,12,70,43.1,62.3,0,31,0.0312,0.125
+"Resto del Atlántico, previo de 36 meses",2025-09,36,70,35.5,96.9,0,31,0.0312,0.0312
+"Área metropolitana, previo de 24 meses",2025-09,24,291,356.3,-18.3,24,31,0.7812,0.375
+"Todo el Atlántico, previo de 24 meses",2025-09,24,361,394.9,-8.6,20,31,0.6562,0.7188
+"Resto del Atlántico, fecha falsa un año antes",2024-09,24,36,30.9,16.6,9,31,0.3125,0.7188
+"Resto del Chocó, previo de 24 meses",2023-01,24,38,54.3,-30.0,27,31,0.875,0.25

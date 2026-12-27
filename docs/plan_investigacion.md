@@ -101,3 +101,11 @@ Posterior a ver los resultados v2. El análisis principal de inicio NO cambia. C
 # Nota v5 (2026-12-15): correcciones antes de publicar
 - Una última revisión comprobó las fechas con más fuentes y cambió varias citas; los datos, el método y las estimaciones no cambian.
 - El límite superior de la ventana de 9 meses es +1 (1,455), no +2. Se informan también los valores p de dos colas en el resumen.
+
+---
+# Nota de la versión 1.1 (2026-12-27)
+
+La prueba 5 de la sección 5, «Desplazamiento al resto del Atlántico», se calculó en el primer análisis
+(`results/estimaciones.csv`: 70 homicidios frente a 32,9 esperados), pero la versión 1.0 del artículo no la mencionó. La 1.1 la
+informa con el método del artículo (`src/resto_atlantico.py`). La comparación con la tendencia propia de la zona y el resto del Chocó
+se añadieron después de ver los totales y son exploratorios.

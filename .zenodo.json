@@ -8,7 +8,7 @@
       "orcid": "0009-0004-7032-290X"
     }
   ],
-  "description": "<p>Datos, código y fuentes LaTeX del artículo «Treguas entre bandas y homicidios en tres ciudades de Colombia: Buenaventura, Quibdó y Barranquilla». Incluye los paneles mensuales con los que se reconstruyen los resultados sin descargar nada, el plan de investigación con sus enmiendas fechadas y las verificaciones. Los paneles y las tablas derivan de registros del Ministerio de Defensa Nacional de Colombia.</p><p>Resumen: Un mes después de que las dos principales bandas de Barranquilla firmaran una tregua, en octubre de 2025, el Gobierno informó una caída interanual de 57 % en los homicidios. Semanas antes, la Policía había atribuido a la tregua cerca de 17 % de la reducción de septiembre. Este estudio compara tres treguas urbanas (Buenaventura, 2022; Quibdó, 2022; Barranquilla, 2025) con 31 municipios sin tregua urbana identificada, a partir de los registros mensuales del Ministerio de Defensa. En los primeros cinco meses, los homicidios quedaron 45 % por debajo de lo esperado en el promedio simple de las tres ciudades (intervalo de 90 %: −61 a −21; p = 0,005, una cola, por aleatorización exacta). Ponderada por el tamaño de cada ciudad, la caída es de 31 % (p = 0,044; 0,053 con dos colas). Buenaventura sostiene el resultado: sin ella la caída estimada es de 26 % y no se distingue de la variación habitual (p = 0,11). La de Barranquilla, 18 %, tampoco se distingue. La diferencia se reduce a 21 % al ampliar la ventana a doce meses, y las treguas renovadas, junto con la del valle de Aburrá, dan una diferencia cercana a cero con un intervalo amplio (−34 a +32). Los datos son compatibles con una reducción inicial en el conjunto de casos, concentrada en uno de ellos; no prueban que cada tregua funcionara.</p>",
+  "description": "<p>Datos, código y fuentes LaTeX del artículo «Treguas entre bandas y homicidios en tres ciudades de Colombia: Buenaventura, Quibdó y Barranquilla». Incluye los paneles mensuales con los que se reconstruyen los resultados sin descargar nada, el plan de investigación con sus enmiendas fechadas y las verificaciones. Los paneles y las tablas derivan de registros del Ministerio de Defensa Nacional de Colombia.</p><p>Resumen: Un mes después de que las dos principales bandas de Barranquilla firmaran una tregua, en octubre de 2025, el Gobierno informó una caída interanual de 57 % en los homicidios. Semanas antes, la Policía había atribuido a la tregua cerca de 17 % de la reducción de septiembre. Este estudio compara tres treguas urbanas (Buenaventura, 2022; Quibdó, 2022; Barranquilla, 2025) con 31 municipios sin tregua urbana identificada, a partir de los registros mensuales del Ministerio de Defensa. En los primeros cinco meses, los homicidios quedaron 45 % por debajo de lo esperado en el promedio simple de las tres ciudades (intervalo de 90 %: −61 a −21; p = 0,005, una cola, por aleatorización exacta). Ponderada por el tamaño de cada ciudad, la caída es de 31 % (p = 0,044; 0,053 con dos colas). Buenaventura sostiene el resultado: sin ella la caída estimada es de 26 % y no se distingue de la variación habitual (p = 0,11). La de Barranquilla, 18 %, tampoco se distingue. En los demás municipios del Atlántico hubo 70 homicidios durante esa tregua, frente a unos 38 esperados (p = 0,06, dos colas); el aumento venía de antes y no se puede establecer si parte de la violencia se desplazó. En el promedio de las tres ciudades, la diferencia se reduce a 21 % al ampliar la ventana a doce meses, y las treguas renovadas, junto con la del valle de Aburrá, dan una diferencia cercana a cero con un intervalo amplio (−34 a +32). Los datos son compatibles con una reducción inicial en el conjunto de casos, concentrada en uno de ellos; no prueban que cada tregua funcionara.</p>",
   "license": "cc-by-sa-4.0",
   "access_right": "open",
   "notes": "Datos y tablas de resultados: CC BY-SA 4.0 (LICENSE-DATA). Texto y figuras: CC BY 4.0 (LICENSE-TEXT). Código: MIT (LICENSE-CODE).",
@@ -27,11 +27,11 @@
     "randomization inference"
   ],
   "language": "spa",
-  "version": "v1.0",
+  "version": "v1.1",
   "related_identifiers": [
     {
       "relation": "isSupplementTo",
-      "identifier": "https://github.com/marcosgo-research/colombia-gang-truces-homicide/tree/v1.0",
+      "identifier": "https://github.com/marcosgo-research/colombia-gang-truces-homicide/tree/v1.1",
       "scheme": "url",
       "resource_type": "software"
     }
